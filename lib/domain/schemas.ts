@@ -68,7 +68,8 @@ export const settingsSchema = z.object({
     z.coerce
       .number("Enter your weekly food budget.")
       .min(0, "Budget can't be negative.")
-      .max(100000, "Enter a budget under 100,000."),
+      .max(100000, "Enter a budget under 100,000.")
+      .optional(),
   ),
   shopDay: z.coerce.number().int().min(1).max(7),
   stores: z.array(z.enum(STORES)).min(1, "Pick at least one place you shop."),

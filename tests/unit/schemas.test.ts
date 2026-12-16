@@ -44,9 +44,10 @@ describe("household settings form", () => {
     ]);
   });
 
-  it("rejects a missing budget", () => {
+  it("accepts a blank budget", () => {
     const result = settingsSchema.safeParse({ ...validSettings, weeklyBudget: "" });
-    expect(result.error?.issues.map((issue) => issue.message)).toEqual(["Enter your weekly food budget."]);
+    expect(result.success).toBe(true);
+    expect(result.data?.weeklyBudget).toBeUndefined();
   });
 });
 

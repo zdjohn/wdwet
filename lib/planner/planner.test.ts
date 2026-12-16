@@ -741,3 +741,23 @@ describe("review round 4", () => {
     expect(thursday.kind === "unfilled" && thursday.message).not.toContain("food rule");
   });
 });
+
+describe("planWeek without a budget", () => {
+  const withoutBudget = withInput({ household: { ...TEST_FAMILY.household, weeklyBudget: null } });
+
+  it("builds a full week", () => {
+    const plan = planWeek(withoutBudget);
+    expect(plan.nights).toHaveLength(7);
+    expect(plan.nights.filter((night) => night.kind === "cooked").length).toBeGreaterThan(0);
+  });
+
+  it("plans the same week as a zero budget, which switches the cost term off", () => {
+    const zero = withInput({ household: { ...TEST_FAMILY.household, weeklyBudget: 0 } });
+    expect(planWeek(withoutBudget)).toEqual(planWeek(zero));
+  });
+
+  it("still lets a check-in budget apply", () => {
+    const plan = planWeek({ ...withoutBudget, checkIn: { requests: "", budget: 250 } });
+    expect(plan).toEqual(planWeek(TEST_FAMILY));
+  });
+});

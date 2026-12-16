@@ -131,14 +131,14 @@ isOneToOne: false
                   ]
                 },"households": {
                   Row: {
-                    "created_at": string,"cuisines": (string)[],"equipment": (string)[],"id": string,"name": string,"plan_inputs_version": number,"setup_completed_at": string | null,"shop_day": number,"stores": (string)[],"weekend_prep": boolean,"weekly_budget": number
+                    "created_at": string,"cuisines": (string)[],"equipment": (string)[],"id": string,"name": string,"plan_inputs_version": number,"setup_completed_at": string | null,"shop_day": number,"stores": (string)[],"weekend_prep": boolean,"weekly_budget": number | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "created_at"?: string,"cuisines"?: (string)[],"equipment"?: (string)[],"id"?: string,"name": string,"plan_inputs_version"?: number,"setup_completed_at"?: string | null,"shop_day"?: number,"stores"?: (string)[],"weekend_prep"?: boolean,"weekly_budget"?: number
+                    "created_at"?: string,"cuisines"?: (string)[],"equipment"?: (string)[],"id"?: string,"name": string,"plan_inputs_version"?: number,"setup_completed_at"?: string | null,"shop_day"?: number,"stores"?: (string)[],"weekend_prep"?: boolean,"weekly_budget"?: number | null
                   }
                   Update: {
-                    "created_at"?: string,"cuisines"?: (string)[],"equipment"?: (string)[],"id"?: string,"name"?: string,"plan_inputs_version"?: number,"setup_completed_at"?: string | null,"shop_day"?: number,"stores"?: (string)[],"weekend_prep"?: boolean,"weekly_budget"?: number
+                    "created_at"?: string,"cuisines"?: (string)[],"equipment"?: (string)[],"id"?: string,"name"?: string,"plan_inputs_version"?: number,"setup_completed_at"?: string | null,"shop_day"?: number,"stores"?: (string)[],"weekend_prep"?: boolean,"weekly_budget"?: number | null
                   }
                   Relationships: [
                     

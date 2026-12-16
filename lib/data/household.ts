@@ -121,7 +121,7 @@ export async function getHouseholdProfile(): Promise<HouseholdProfile | null> {
   const setupComplete = household.setup_completed_at !== null;
   return {
     name: household.name,
-    weeklyBudget: setupComplete ? household.weekly_budget : null,
+    weeklyBudget: household.weekly_budget,
     cuisines: household.cuisines,
     equipment: household.equipment,
     stores: household.stores,
@@ -400,7 +400,7 @@ export async function saveSettings(
       .update({
         ...(input.householdName === undefined ? {} : { name: input.householdName }),
         ...(equipment === undefined ? {} : { equipment }),
-        weekly_budget: input.weeklyBudget,
+        weekly_budget: input.weeklyBudget ?? null,
         shop_day: input.shopDay,
         stores,
         cuisines: input.cuisines,
