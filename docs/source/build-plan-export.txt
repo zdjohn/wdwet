@@ -1,0 +1,517 @@
+This doc holds suggestions that nobody has accepted yet. What the doc says today is the text with every ins element left out and every del element kept; a block with suggest=ins is left out too. Report that as the doc, and mention each suggestion separately as a proposal. What you write yourself (a plain edit, a comment, a new doc) goes by that same text: it leaves out ins words and keeps del words, unless the person asks you to use a proposal's words.
+# Family meal planner: MVP build plan
+2026-12-15 · @JZ
+## Goal and MVP scope
+The MVP is one Next.js web app on Supabase that takes a family from a five-minute setup to a planned, shopped and rated week, then repeats that loop every week.
+In scope
+- Household setup: members and ages, food rules, weeknight cooking time, budget, stores, cuisines
+- Weekend check-in: who is home, events, food to use up, requests
+- Plan generation with swap and lock, built by a rule-based planner inside Next.js
+- Shopping list grouped by aisle and store, with pantry items deducted
+- One-tap meal ratings that feed the next plan
+- A curated starter recipe library of about 150 recipes, loaded as seed data[[INS: and shared with every signed-in user; families can add their own recipes and edit copies of shared ones]]
+- Weekend prep checklist built from the locked plan, with batch-cooking and night-before tasks
+Out of scope for now
+- Notion, in any part of the build
+- A separate Python planner service
+- Native mobile apps (the web app should work on a phone browser)
+- Online cart ordering and the monthly review summary
+Done means one real family (yours) plans, shops and rates with it for four weeks in a row, and check-in to a locked plan takes under 10 minutes.
+## Stack and architecture
+Next.js is both the frontend and the backend: pages render on the server, writes go through server actions, and the planner is a server-only module in the same codebase. Supabase supplies Postgres and sign-in.
+|  | 
+Layer | 
+Choice | 
+Role
+|  | 
+App | 
+Next.js App Router, TypeScript | 
+Pages, server actions, route handlers
+|  | 
+UI | 
+Tailwind CSS, shadcn/ui | 
+Cards, chips, forms and checklists from the mockup
+|  | 
+Validation | 
+Zod | 
+Checks every form and action input
+|  | 
+Database | 
+Supabase Postgres | 
+All app data; row-level security per household
+|  | 
+Auth | 
+Supabase Auth | 
+Email magic link to start
+|  | 
+Migrations | 
+Supabase CLI | 
+Versioned SQL schema and seed data
+|  | 
+Planner | 
+lib/planner, server-only | 
+Filter, rank and fill; pure functions
+|  | 
+Tests | 
+Vitest, Playwright | 
+Planner unit tests; one end-to-end weekly loop
+|  | 
+Hosting | 
+Vercel | 
+App hosting
+Keep the planner as pure functions (data in, plan out) with no database calls inside. A server action loads the data, calls the planner and saves the result. That keeps the planner easy to test now and easy to move out later if it ever needs to be.
+Pages read from Postgres, actions write to it, and only server actions call the planner.
+## Data model
+The 14 entities from the whiteboard's ER diagram become Postgres tables, plus a household_users table that links sign-in accounts to a household. Every household table carries household_id, and row-level security lets a user see only rows of households they belong to. [[INS:Shared recipes are visible to every signed-in user]][[DEL:Recipe tables are shared]] and read-only[[INS:. A family can add its own recipes or copy a shared one to edit, and those are private to the household]][[DEL: for users]].
+|  | 
+Table | 
+Key columns | 
+Written by
+|  | 
+households | 
+name, weekly_budget, weeknight_minutes, cuisines[], equipment[], stores[], shop_day | 
+Setup, Family
+|  | 
+household_users | 
+user_id, household_id, role | 
+Sign-up, invites
+|  | 
+members | 
+household_id, name, birth_year, portion_factor, kids_version | 
+Setup, Family
+|  | 
+dietary_rules | 
+member_id (null = everyone), kind, ingredient_id or tag, is_hard | 
+Setup, Family
+|  | 
+calendar_events | 
+household_id, member_id, date, kind | 
+Check-in
+|  | 
+pantry_items | 
+household_id, ingredient_id, qty, unit, expires_on | 
+Check-in, Shopping
+|  | 
+recipes | 
+[[INS:owner_household_id (null = shared), copied_from, ]]title, cuisine, prep_min, cook_min, servings, cost, equipment[], tags[] | 
+Seed[[INS:, Family]][[DEL: only]]
+|  | 
+ingredients | 
+name, aisle, allergen_tags[], unit, unit_cost | 
+Seed only
+|  | 
+recipe_ingredients | 
+recipe_id, ingredient_id, qty, unit | 
+Seed[[INS:, Family]][[DEL: only]]
+|  | 
+weekly_plans | 
+household_id, week_start, status (draft, locked), est_cost | 
+Planner
+|  | 
+planned_meals | 
+plan_id, date, slot, recipe_id, cook_member_id, servings, leftover_of, score_reasons | 
+Planner, swap
+|  | 
+shopping_items | 
+plan_id, ingredient_id, qty, unit, store, aisle, bought | 
+Planner, Shopping
+|  | 
+meal_ratings | 
+planned_meal_id, member_id, score, note | 
+Rate
+|  | 
+prep_tasks, reviews | 
+prep_tasks: plan_id, planned_meal_id, due_at, description, done. reviews: table only for now | 
+Planner, Prep (reviews later)
+score_reasons stores why the planner picked each meal, which feeds the "why this meal" notes on the plan screen.
+## Planner logic
+The planner runs inside a server action in seven steps. It is rule-based and deterministic, so the same inputs always give the same plan, and every choice can be explained.
+- Load context: household, members, rules, the week's calendar events, pantry, the last 8 weeks of ratings, and the [[INS:shared recipes plus the household's own]][[DEL:recipe catalogue]].
+- Build slots: one dinner slot per night. Each slot gets its attendees, servings (sum of their portion factors), a time limit from the weeknight settings, or a leftovers flag.
+- Filter (hard rules): drop any recipe that contains an ingredient or allergen tag matching a rule of anyone eating that night, needs equipment the household lacks, or takes longer than the slot allows.
+- Score (soft preferences): rank what is left with a weighted score.
+- Fill: fill the tightest slots first (shortest time, most rules), avoid repeating a cuisine or main protein on back-to-back nights, and pair a cook-double meal with the next leftovers slot.
+- Outputs: save the draft weekly_plans and planned_meals. On lock, build shopping_items: recipe ingredients scaled to servings, minus pantry stock, grouped by store and aisle. Also build prep tasks: weekend batch cooking for the week's meals, plus night-before steps such as marinating or thawing.
+- Swap: re-run fill for one slot, excluding the current recipe and keeping locked meals fixed.
+The score for a recipe:
+```
+
+```
+
+Each term is scaled 0 to 1: cuisine match, the family's average rating, share of ingredients already in the pantry, a match to a check-in request, how recently it was cooked, and cost against the slot's share of the budget. Start with equal weights and tune them during the pilot.
+## Screens and routes
+[[INS:Eight]][[DEL:Seven]] routes cover the MVP. Five match the mockup screens; sign-in[[INS:,]][[DEL: and]] the family profile[[INS: and the recipes]] page are added.
+|  | 
+Route | 
+Screen | 
+Server actions
+|  | 
+/login | 
+Magic-link sign-in | 
+Supabase Auth
+|  | 
+/setup | 
+First-time setup | 
+saveHousehold, addMember, addRule
+|  | 
+/plan/next/check-in | 
+Weekend check-in | 
+saveCheckIn
+|  | 
+/plan/next | 
+Next week's plan | 
+buildPlan, swapMeal, lockMeal, lockPlan
+|  | 
+/shopping | 
+Shopping list | 
+toggleItem, addBackPantryItem
+|  | 
+/prep | 
+Weekend prep checklist | 
+toggleTask
+|  | 
+/tonight | 
+Rate tonight's dinner | 
+saveRatings
+|  | 
+/family | 
+Edit members, rules, budget and stores | 
+Same actions as setup
+|  | 
+[[INS:/recipes]] | 
+[[INS:Browse shared recipes, add your own, edit a copy]] | 
+[[INS:saveRecipe]][[INS:, ]][[INS:copyRecipe]]
+Pages read with server components straight from Supabase; every write goes through a server action that checks the input with Zod and relies on row-level security.
+## Milestones
+Six phases, each ending in something a family can use. No dates yet; each phase starts when the last one's done criteria pass.
+- Foundations: repo, Supabase project, auth, migrations for every table, row-level security policies, and the seeded recipe library.
+- Done when you can sign in and browse seeded recipes, and another account cannot read your household's rows.
+- Setup flow: the /setup[[INS:, ]][[INS:/family]][[INS: and ]][[INS:/recipes]][[DEL: and ]][[DEL:/family]] screens.
+- Done when a household with members, rules, weeknight times, budget and stores is saved and editable[[INS:, and a family can add a recipe or edit a copy of a shared one]].
+- Check-in and planner v1: the check-in screen, the planner module, and the plan screen with swap and lock.
+- Done when a generated plan never breaks a hard rule (covered by unit tests) and a swap returns a new valid meal.
+- Shopping list and prep checklist: built on lock, with scaling, pantry deduction, and store and aisle grouping.
+- Done when quantities match the plan's servings, pantry items are left off, and every meal that needs prep has its tasks on the weekend checklist.
+- Ratings and learning: the /tonight screen and rating terms in the score.
+- Done when a meal rated "Not again" stops appearing and a loved meal comes back sooner.
+- Family pilot: four weeks of real use, with friction fixed as it shows up.
+- Done when the success measure in the scope section is met.
+After the MVP: monthly review, GitHub Actions CI with a protected main branch, weekly reminder emails, online cart ordering, and invites for a second adult.
+## Definition of done and smoke tests
+The build is finished when every smoke test below passes on a freshly reset database and the app runs in production. The MVP itself is done later, when the four-week family pilot meets the success measure in the scope section.
+Build complete means all of these are true
+- Every smoke test from S1 to S6 passes after supabase db reset
+- Pre-commit and pre-push hooks pass with no skipped checks
+- The app is deployed to Vercel production and sign-in works there
+- No known bug lets a meal break a hard food rule, or lets one household see another's data
+Rules for the agent carrying out the build
+- Work milestone by milestone. A milestone is done only when all of its smoke tests pass; then commit and report which tests passed.
+- Before each run, reset the database with supabase db reset. It applies every migration and seeds the recipe library plus two fixture households.
+- Turn each smoke test into an automated test: Vitest, pgTAP or Playwright tagged @smoke. pnpm smoke runs them all.
+- Never change a smoke test's expected result to make it pass. If a test looks wrong, stop and ask.
+- If a test fails three times in a row, stop and report the failure with its output.
+Fixture data seeded for testing
+- Test family: Alex and Sam (adults), Mia (8), Leo (5, peanut allergy). Everyone: no pork. Dinner time Mon 30 min, Tue 15 min, Wed 30 min, Thu leftovers, Fri 45 min. Sam is out on Tuesday.
+- Other family: a second household with its own user, used only to prove data isolation.
+S1 Foundations
+|  | 
+ID | 
+Check | 
+Expected
+|  | 
+S1.1 | 
+Run pnpm check on a clean clone | 
+Format, lint, type check and unit tests all pass
+|  | 
+S1.2 | 
+Run supabase db reset | 
+Every migration applies; at least 150 recipes are seeded, each with ingredients
+|  | 
+S1.3 | 
+List public tables without row-level security | 
+None
+|  | 
+S1.4 | 
+Sign in with a magic link in local dev | 
+A new user lands on /setup
+|  | 
+S1.5 | 
+As Other family's user, select Test family rows | 
+Zero rows from every household table
+S2 Setup flow
+|  | 
+ID | 
+Check | 
+Expected
+|  | 
+S2.1 | 
+Complete /setup with the Test family | 
+4 members, 2 rules, weeknight times and budget saved; a reload shows them
+|  | 
+S2.2 | 
+Submit a blank name or a negative budget | 
+Inline error; nothing written
+|  | 
+S2.3 | 
+Edit a member in /family | 
+The change persists after reload
+|  | 
+S2.4 | 
+Call a setup server action by direct POST with no session | 
+Rejected as unauthorized; nothing written
+S3 Check-in and planner
+|  | 
+ID | 
+Check | 
+Expected
+|  | 
+S3.1 | 
+Save the check-in with Sam out on Tuesday | 
+Attendance and events saved
+|  | 
+S3.2 | 
+Build the plan | 
+A draft with 7 dinner slots; Thursday is leftovers
+|  | 
+S3.3 | 
+Inspect every planned recipe | 
+No ingredient tagged peanut or pork
+|  | 
+S3.4 | 
+Compare recipe time to each slot | 
+Prep plus cook time never exceeds the slot's limit
+|  | 
+S3.5 | 
+Check servings per slot | 
+Equal to the sum of the attendees' portion factors; Tuesday excludes Sam
+|  | 
+S3.6 | 
+Check cuisines night to night | 
+No cuisine repeats on back-to-back nights
+|  | 
+S3.7 | 
+Swap Wednesday with Monday locked | 
+Wednesday gets a different valid recipe; Monday is unchanged
+|  | 
+S3.8 | 
+Build twice with the same inputs | 
+Identical plans
+|  | 
+S3.9 | 
+Add rules that exclude every recipe for one night | 
+A clear message for that night; the rest of the plan still builds
+|  | 
+S3.10 | 
+Open the plan screen | 
+Each meal shows its "why this meal" reasons
+S4 Shopping list and prep checklist
+|  | 
+ID | 
+Check | 
+Expected
+|  | 
+S4.1 | 
+Lock the plan | 
+Each quantity equals the recipe amount scaled to servings, rounded up to a buyable unit
+|  | 
+S4.2 | 
+Add rice to the pantry, then lock | 
+Rice is left off the list; "add it back" restores it
+|  | 
+S4.3 | 
+Tick an item and reload | 
+Still ticked; items grouped by store, then aisle
+|  | 
+S4.4 | 
+Open /prep | 
+Every meal that needs prep has its tasks, each due on the weekend or the night before
+|  | 
+S4.5 | 
+Swap a meal after locking, then lock again | 
+The list is rebuilt with no duplicate items
+S5 Ratings and learning
+|  | 
+ID | 
+Check | 
+Expected
+|  | 
+S5.1 | 
+Rate tonight's dinner for all four members, then rate again | 
+One rating per member per meal; the second rating replaces the first
+|  | 
+S5.2 | 
+Mark a recipe "Not again", then build next week | 
+That recipe does not appear
+|  | 
+S5.3 | 
+Mark a recipe "Loved it", then build next week | 
+Its score is higher than before the rating
+S6 Release
+|  | 
+ID | 
+Check | 
+Expected
+|  | 
+S6.1 | 
+Run the Playwright weekly loop on a fresh database | 
+Setup, check-in, plan, lock, shopping, prep and rating all pass in one run
+|  | 
+S6.2 | 
+Open every route at 390 px width | 
+Usable with no sideways scrolling
+|  | 
+S6.3 | 
+Run an automated accessibility scan on every route | 
+No critical issues
+|  | 
+S6.4 | 
+Search the production client bundle for server secrets | 
+The Supabase secret key appears nowhere
+|  | 
+S6.5 | 
+Sign in and build a plan on production | 
+Works end to end
+## Risks and open questions
+The biggest risk is recipe data quality: the allergy filter and the shopping list both depend on clean, normalised ingredients.
+|  | 
+Risk | 
+Effect | 
+Mitigation
+|  | 
+Messy ingredient data | 
+Wrong quantities, missed allergens | 
+One canonical ingredients table with allergen tags; recipes link to it, never free text
+|  | 
+Allergy filter misses a hidden ingredient | 
+Unsafe meal suggested | 
+Filter on allergen tags as well as names; show "check labels" on flagged meals
+|  | 
+Unit conversion | 
+Odd shopping amounts (for example 0.37 tins) | 
+A small unit map per ingredient; round up to purchasable units
+|  | 
+Repetitive plans from a small catalogue | 
+Family stops using it | 
+Recency penalty, and add recipes during the pilot
+|  | 
+Pantry drifts from reality | 
+Items wrongly skipped | 
+Easy "add it back" on the shopping list; pantry stays optional
+Open questions
+- Where do the starter recipes come from: written by you, or licensed from a source?
+- Does each adult get their own login from day one, or one shared family login?
+- Is the plan dinner-only for the MVP, or do school and work lunches count as slots too?
+## Stack check against current versions
+The stack still holds as of mid-December 2026. The plan needs version pins, and five practice changes, mostly around auth and data access.
+|  | 
+Area | 
+Plan today | 
+Current state | 
+Change to make
+|  | 
+Next.js | 
+App Router, no version | 
+16.5 shipped on 2 Dec 2026 (release) | 
+Start on Next.js 16.5. Use proxy.ts; middleware.ts is the Next.js 15 name
+|  | 
+Supabase auth | 
+Supabase Auth, magic link | 
+@supabase/ssr with cookie sessions; the publishable key replaces the anon key (guide) | 
+Add browser, server and proxy client helpers. Env var NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY. Let the proxy refresh sessions. Protect pages and data with getClaims(), never getSession()
+|  | 
+Data access | 
+Pages read straight from Supabase | 
+Next.js recommends a server-only Data Access Layer for new projects that checks authorization and returns minimal objects (guide) | 
+Add lib/data as the only module that queries Supabase. Pages and actions call it
+|  | 
+Server actions | 
+Zod validation plus row-level security | 
+Actions can be called by direct POST, so each one must re-check who the user is and whether they own the row, and return only what the UI needs | 
+Check the user and household inside every action. Return a status, not database rows
+|  | 
+Row-level security | 
+Policies per household | 
+Wrap auth.uid() in select, index policy columns, add to authenticated, and enable RLS on every exposed table (guide) | 
+Add an is_household_member() security-definer function and index every household_id
+|  | 
+Tailwind CSS | 
+Tailwind CSS | 
+The v4 line, now at 4.3 (release) | 
+Use v4's CSS-first config; no tailwind.config.js
+|  | 
+shadcn/ui | 
+shadcn/ui | 
+Base UI became the default component base for new projects in July 2026; Radix is still supported (changelog) | 
+Accept the Base UI default
+|  | 
+Zod | 
+Zod | 
+Zod 4 is stable, latest 4.5 (release) | 
+Use Zod 4, imported from zod
+|  | 
+Vitest | 
+Vitest | 
+5.0 shipped on 3 Sep 2026 and needs Node.js 22.12 or later (notes) | 
+Pin Vitest 5 and run Node.js 22 or later locally and on Vercel
+Playwright was not checked; keep it as planned.
+## Code quality guardrails
+During the MVP, every change passes the same gates on your machine through git hooks: format, lint, type check, generated database types, and tests. CI is a follow-up after the MVP. Set all of them up in milestone 1, before any feature code, so the codebase never has to be cleaned up later.
+|  | 
+Gate | 
+Tool and setting | 
+Pre-commit | 
+Pre-push | 
+Before a release
+|  | 
+Format | 
+Prettier with the Tailwind class-sorting plugin | 
+Fix staged files | 
+ | 
+
+|  | 
+Lint | 
+ESLint flat config with eslint-config-next (core web vitals and TypeScript rules) | 
+Fix staged files | 
+ | 
+
+|  | 
+Type check | 
+TypeScript strict plus noUncheckedIndexedAccess; run tsc --noEmit | 
+ | 
+Yes | 
+
+|  | 
+Database types | 
+supabase gen types typescript --local into lib/database.types.ts | 
+ | 
+Fail if the file is out of date | 
+
+|  | 
+Unit tests | 
+Vitest 5 for the planner, the data access layer and Zod schemas | 
+ | 
+Yes | 
+
+|  | 
+Database tests | 
+supabase test db (pgTAP) for row-level security: one household cannot read another's rows | 
+ | 
+ | 
+Run by hand
+|  | 
+End-to-end | 
+Playwright: setup, check-in, plan, shopping, rating | 
+ | 
+ | 
+Run by hand
+Next.js 16 removed next lint, and next build no longer lints, so linting only happens if the scripts and hooks call ESLint directly (Next.js docs). Supabase documents the same type-drift check for CI, which the pre-push hook copies for now (guide).
+Hooks: Husky with lint-staged. Pre-commit stays under a few seconds by touching only staged files; slower checks run on pre-push and in CI.
+CI (follow-up after the MVP): a GitHub Actions workflow on every pull request that runs install, format check, lint, type check, the database type check, unit tests, database tests and Playwright against a local Supabase stack. Then protect main so a pull request merges only when every check is green. Until then, the hooks and the before-release checks above are the gate.
+Project conventions
+- One package manager (pnpm), a lockfile in git, and .nvmrc pinned to Node.js 22
+- .editorconfig and shared editor settings: format on save, ESLint fixes on save
+- Import alias @/ for the project root
+- Folders: app/ routes, lib/data data access layer, lib/planner planner, lib/supabase clients, components/ui shadcn/ui components
+- Every server action follows one shape: parse with Zod, check the user and household in the data access layer, write, return a status
+- .env.example lists every variable; real values live in .env.local and Vercel, never in git
+Biome could replace both Prettier and ESLint with one faster tool. This plan keeps ESLint because eslint-config-next carries the Next.js and React Hooks rules.

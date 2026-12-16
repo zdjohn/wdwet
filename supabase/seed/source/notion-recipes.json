@@ -1,0 +1,3536 @@
+[
+  {
+    "name": "Banh Mi Op La (Eggs & Baguette)",
+    "category": "Breakfast",
+    "origin": [
+      "Vietnamese"
+    ],
+    "total_minutes": 10,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "2 eggs",
+      "1 small baguette",
+      "1/2 tomato",
+      "1/4 onion, sliced",
+      "1 tsp Maggi or soy",
+      "cucumber",
+      "coriander",
+      "pepper"
+    ],
+    "method": "1. Fry onion 1 min in a small pan.\n2. Crack in the eggs and add tomato; cook to your liking.\n3. Season with Maggi/soy and pepper.\n4. Eat straight from the pan with baguette, cucumber and coriander.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 18,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Saigon street breakfast; eggs plus fresh veg."
+  },
+  {
+    "name": "Black Sesame Soy-Milk Oats",
+    "category": "Breakfast",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 8,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "1/2 cup rolled oats",
+      "1 cup unsweetened soy milk",
+      "1 tbsp black sesame powder",
+      "1 tsp honey",
+      "banana or berries"
+    ],
+    "method": "1. Simmer oats and soy milk 4–5 min, stirring.\n2. Stir in black sesame powder.\n3. Sweeten lightly with honey.\n4. Top with fruit.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 15,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Wholegrain, plant protein, calcium; tastes like tang yuan filling."
+  },
+  {
+    "name": "Dan Bing (Taiwanese Egg Crepe)",
+    "category": "Breakfast",
+    "origin": [
+      "Taiwanese"
+    ],
+    "total_minutes": 10,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "1 frozen roti/paratha (or scallion pancake)",
+      "1 egg",
+      "1 tbsp corn kernels",
+      "1 slice cheese or ham",
+      "soy paste or sweet chilli to serve"
+    ],
+    "method": "1. Cook the frozen roti in a dry pan 1–2 min each side.\n2. Pour a beaten egg with corn into the pan and put the roti on top.\n3. Cook 1 min, flip, and add cheese/ham.\n4. Roll up, cut into pieces, and drizzle with sauce.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 14,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Taiwan's breakfast-shop favourite."
+  },
+  {
+    "name": "Fish Ball Noodle Soup",
+    "category": "Breakfast",
+    "origin": [
+      "Singaporean"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "200 g fresh egg noodles (mee pok) or rice noodles",
+      "10 fish balls",
+      "4 cups chicken/anchovy stock",
+      "2 bok choy",
+      "1 tsp soy",
+      "fried shallots",
+      "spring onion"
+    ],
+    "method": "1. Bring stock to a boil and add fish balls 4 min.\n2. Cook noodles in a separate pot 2 min, then drain.\n3. Add bok choy to the stock 1 min.\n4. Put noodles in bowls and pour over the soup, fish balls and greens; top with shallots.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 20,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Light protein; fish balls are processed and salty — use low-salt stock."
+  },
+  {
+    "name": "Gilgeori Toast (Korean Street Toast)",
+    "category": "Breakfast",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 12,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "2 slices bread",
+      "1 egg",
+      "1/2 cup shredded cabbage",
+      "1 tbsp carrot, grated",
+      "1 slice ham",
+      "1 slice cheese",
+      "1 tsp butter",
+      "ketchup",
+      "pinch sugar"
+    ],
+    "method": "1. Mix egg, cabbage and carrot; fry as a bread-sized patty 2 min each side.\n2. Toast bread in butter.\n3. Layer egg patty, ham and cheese, then a little sugar and ketchup.\n4. Close and cut in half.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 18,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Cabbage adds veg; skip the sugar to lighten it."
+  },
+  {
+    "name": "Gyeran Bap (Egg Rice)",
+    "category": "Breakfast",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 5,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "1 cup warm cooked rice",
+      "1–2 eggs",
+      "1 tsp butter",
+      "1 tsp soy sauce",
+      "1/2 tsp sesame oil",
+      "spring onion",
+      "roasted seaweed (gim)"
+    ],
+    "method": "1. Fry egg(s) sunny-side up with crispy edges.\n2. Put butter on the hot rice and add the egg.\n3. Drizzle soy and sesame oil and sprinkle spring onion.\n4. Mix and eat wrapped in seaweed.",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 15,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Fast protein; add kimchi or cucumber for veg."
+  },
+  {
+    "name": "Gyeran Jjim (Korean Steamed Egg)",
+    "category": "Breakfast",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Gluten-free option",
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "3 eggs",
+      "3/4 cup water or stock",
+      "1/2 tsp salt or fish sauce",
+      "1 spring onion",
+      "sesame seeds"
+    ],
+    "method": "1. Whisk eggs with water and salt until smooth.\n2. Pour into a small pot (earthenware or saucepan) on medium, stirring the bottom for 2 min.\n3. When it starts to set, add spring onion, cover with a bowl/lid and steam on low 5–6 min until puffed.\n4. Serve with rice.",
+    "calories_per_serve": 220,
+    "protein_g_per_serve": 15,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Light, high protein, very soft — good for younger kids."
+  },
+  {
+    "name": "HK Macaroni Soup with Egg",
+    "category": "Breakfast",
+    "origin": [
+      "Chinese",
+      "Hong Kong"
+    ],
+    "total_minutes": 12,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "80 g macaroni",
+      "1.5 cups chicken stock",
+      "2 slices ham, cut in strips",
+      "1 egg",
+      "1/4 cup frozen peas/corn",
+      "white pepper"
+    ],
+    "method": "1. Boil macaroni 8–9 min, then drain.\n2. Heat stock with ham and peas/corn.\n3. Fry the egg sunny-side up.\n4. Add macaroni to the soup and top with the egg and pepper.",
+    "calories_per_serve": 400,
+    "protein_g_per_serve": 18,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Cha chaan teng comfort food; chicken instead of ham is healthier."
+  },
+  {
+    "name": "HK Scrambled Egg Sandwich",
+    "category": "Breakfast",
+    "origin": [
+      "Chinese",
+      "Hong Kong"
+    ],
+    "total_minutes": 8,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "3 eggs",
+      "2 tbsp milk",
+      "pinch salt",
+      "1 tsp butter",
+      "2 slices bread"
+    ],
+    "method": "1. Whisk eggs with milk and salt.\n2. Melt butter on low heat, add eggs, and fold slowly 1–2 min until silky and just set.\n3. Toast bread (optional).\n4. Fill generously and cut.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 18,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Silky Hong Kong-style eggs; wholemeal bread lifts fibre."
+  },
+  {
+    "name": "Japanese Breakfast Set (Salmon, Miso, Rice)",
+    "category": "Breakfast",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Gluten-free option"
+    ],
+    "ingredients": [
+      "2 salmon fillets (salted)",
+      "3 cups water + 1 tsp dashi powder",
+      "2 tbsp miso",
+      "100 g silken tofu, cubed",
+      "wakame",
+      "2 cups cooked rice"
+    ],
+    "method": "1. Pan-fry or grill salmon 4–5 min each side.\n2. Heat water with dashi; add tofu and wakame for 2 min.\n3. Turn off the heat and dissolve the miso (don't boil).\n4. Serve with rice and pickles.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Classic balanced breakfast: omega-3, soy protein, low sugar."
+  },
+  {
+    "name": "Kaya Toast & Soft-Boiled Eggs",
+    "category": "Breakfast",
+    "origin": [
+      "Singaporean"
+    ],
+    "total_minutes": 10,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "2 slices white bread",
+      "1 tbsp kaya (store-bought)",
+      "thin slices cold butter",
+      "2 eggs",
+      "dark soy sauce",
+      "white pepper"
+    ],
+    "method": "1. Lower eggs into boiling water, turn off the heat, cover and leave 6–7 min.\n2. Toast bread until crisp and spread with kaya and cold butter slices.\n3. Crack eggs into a bowl and add dark soy and white pepper.\n4. Dip toast into the eggs.",
+    "calories_per_serve": 430,
+    "protein_g_per_serve": 15,
+    "nutrition_rating": "2 ★★☆☆☆",
+    "nutrition_notes": "Classic kopitiam breakfast; kaya is high in sugar, so keep it as a treat."
+  },
+  {
+    "name": "Khai Jiao (Thai Omelette) on Rice",
+    "category": "Breakfast",
+    "origin": [
+      "Thai"
+    ],
+    "total_minutes": 8,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "2 eggs",
+      "1 tsp fish sauce",
+      "1 tsp water",
+      "2 tbsp oil",
+      "3/4 cup cooked jasmine rice",
+      "sriracha",
+      "cucumber"
+    ],
+    "method": "1. Whisk eggs, fish sauce and water hard until frothy.\n2. Heat oil until very hot.\n3. Pour eggs in from a height — they puff and crisp. Flip after 1 min, cook 30 sec more.\n4. Slide onto rice with sriracha and cucumber.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 16,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Crispy and fluffy; uses more oil, so drain on paper."
+  },
+  {
+    "name": "Kimchi Scrambled Eggs on Rice",
+    "category": "Breakfast",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 8,
+    "serves": 1,
+    "tags": [
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "2 eggs",
+      "1/3 cup kimchi, chopped",
+      "1 tsp oil",
+      "1 spring onion",
+      "3/4 cup cooked rice (or toast)"
+    ],
+    "method": "1. Fry kimchi in oil 2 min.\n2. Pour in beaten eggs and gently scramble 1–2 min.\n3. Top with spring onion.\n4. Serve on rice or toast.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 17,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Fermented veg + protein; kimchi is salty, so no extra salt."
+  },
+  {
+    "name": "Natto Rice",
+    "category": "Breakfast",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 3,
+    "serves": 1,
+    "tags": [
+      "Gluten-free option",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "1 pack natto (with sauce and mustard)",
+      "1 cup hot rice",
+      "spring onion",
+      "optional: egg yolk, kimchi"
+    ],
+    "method": "1. Stir natto with its sauce vigorously until stringy.\n2. Add a little mustard and spring onion.\n3. Pile onto hot rice.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 16,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Very high fibre, probiotic and vitamin K2. Acquired taste."
+  },
+  {
+    "name": "Okayu with Egg (Japanese Rice Porridge)",
+    "category": "Breakfast",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Gluten-free",
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "1 cup cooked rice",
+      "2.5 cups water + 1/2 tsp dashi",
+      "1 egg",
+      "pinch salt",
+      "spring onion",
+      "umeboshi or furikake"
+    ],
+    "method": "1. Simmer rice in water and dashi 8–10 min, stirring, until creamy.\n2. Drizzle in the beaten egg and stir gently.\n3. Season and top with spring onion.\n4. Serve with umeboshi or furikake.",
+    "calories_per_serve": 280,
+    "protein_g_per_serve": 11,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Gentle and warming; add spinach to boost veg."
+  },
+  {
+    "name": "Quick Congee from Cooked Rice",
+    "category": "Breakfast",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Gluten-free option",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "1 cup cooked rice",
+      "3 cups water or chicken stock",
+      "3 slices ginger",
+      "1 egg or 80 g chicken mince",
+      "pinch salt",
+      "white pepper",
+      "spring onion",
+      "toppings: pork floss, soy"
+    ],
+    "method": "1. Simmer rice, water and ginger 10–12 min, stirring, until thick (blitz briefly for extra smooth).\n2. Stir in mince (or drizzle the egg) and cook 2 min.\n3. Season with salt and white pepper.\n4. Top with spring onion and a little pork floss.",
+    "calories_per_serve": 300,
+    "protein_g_per_serve": 12,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Easy on the stomach; frozen cooked rice breaks down even faster."
+  },
+  {
+    "name": "Quick Jianbing (Chinese Crepe)",
+    "category": "Breakfast",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "Batter: 1/2 cup flour + 2 tbsp cornflour + 2/3 cup water",
+      "2 eggs",
+      "spring onion and coriander",
+      "2 tbsp hoisin",
+      "1 tsp chilli sauce (optional)",
+      "2 wonton crisps or lettuce leaves"
+    ],
+    "method": "1. Pour a thin crepe into a lightly oiled large pan and swirl.\n2. Crack an egg on top, spread it, and sprinkle herbs.\n3. Flip after 1 min, then brush with hoisin.\n4. Add crisps/lettuce, fold into a square, and slice.",
+    "calories_per_serve": 430,
+    "protein_g_per_serve": 15,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Street-food classic; lettuce instead of fried crisps keeps it lighter."
+  },
+  {
+    "name": "Roti Canai with Egg & Curry Dip",
+    "category": "Breakfast",
+    "origin": [
+      "Malaysian"
+    ],
+    "total_minutes": 12,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "1–2 frozen roti canai",
+      "1 egg",
+      "1/2 cup canned dhal or leftover curry",
+      "1 tsp oil"
+    ],
+    "method": "1. Cook roti in a dry pan 1–2 min each side until flaky.\n2. For roti telur: pour the egg on the pan, lay the roti over it, flip after 1 min, and fold.\n3. Warm the dhal/curry.\n4. Tear and dip.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 14,
+    "nutrition_rating": "2 ★★☆☆☆",
+    "nutrition_notes": "Flaky pastry = high fat; dhal adds fibre and protein."
+  },
+  {
+    "name": "Scallion Egg Pancake (Jidan Bing)",
+    "category": "Breakfast",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "1/2 cup flour",
+      "2 eggs",
+      "2/3 cup water",
+      "2 spring onions, chopped",
+      "pinch salt",
+      "oil"
+    ],
+    "method": "1. Whisk flour, eggs, water and salt into a thin batter; stir in spring onions.\n2. Pour a ladle into an oiled hot pan and swirl thin.\n3. Cook 2 min each side until golden.\n4. Roll up or cut into wedges; dip in soy.",
+    "calories_per_serve": 360,
+    "protein_g_per_serve": 13,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Add grated zucchini or carrot to the batter for veg."
+  },
+  {
+    "name": "Sinangag at Itlog (Garlic Rice & Egg)",
+    "category": "Breakfast",
+    "origin": [
+      "Filipino"
+    ],
+    "total_minutes": 10,
+    "serves": 1,
+    "tags": [
+      "Gluten-free",
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "1.5 cups cold cooked rice",
+      "4 garlic cloves, minced",
+      "1 tbsp oil",
+      "pinch salt",
+      "1–2 eggs",
+      "tomato and cucumber"
+    ],
+    "method": "1. Fry garlic in oil on medium until golden, then remove half for topping.\n2. Add rice and salt; fry 3–4 min.\n3. Fry the egg(s) sunny-side up.\n4. Top the rice with the egg and crispy garlic; serve with tomato.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 14,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Add leftover lean meat for a \"silog\" protein boost."
+  },
+  {
+    "name": "Soy Milk & Youtiao",
+    "category": "Breakfast",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 8,
+    "serves": 1,
+    "tags": [
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "300 ml unsweetened soy milk",
+      "1 youtiao (frozen/store-bought)",
+      "optional sugar"
+    ],
+    "method": "1. Reheat youtiao in an air fryer or oven 4–5 min until crisp.\n2. Warm soy milk in a pot or microwave.\n3. Sweeten lightly if you like.\n4. Dip youtiao in the soy milk.",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 14,
+    "nutrition_rating": "2 ★★☆☆☆",
+    "nutrition_notes": "Traditional but youtiao is deep-fried — have it occasionally."
+  },
+  {
+    "name": "Taiwanese Breakfast Sandwich",
+    "category": "Breakfast",
+    "origin": [
+      "Taiwanese"
+    ],
+    "total_minutes": 8,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "3 slices white bread",
+      "1 egg",
+      "1 slice ham",
+      "1/4 cucumber, thinly sliced",
+      "1 tbsp mayo"
+    ],
+    "method": "1. Fry the egg flat and fry the ham briefly.\n2. Spread mayo on the bread.\n3. Layer bread–egg–bread–ham and cucumber–bread.\n4. Trim crusts and cut diagonally.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 17,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Quick and filling; swap ham for chicken to reduce processed meat."
+  },
+  {
+    "name": "Tomato & Egg Stir-Fry with Rice",
+    "category": "Breakfast",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 10,
+    "serves": 2,
+    "tags": [
+      "Gluten-free option",
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "4 eggs",
+      "3 tomatoes, cut in wedges",
+      "1 tsp sugar",
+      "1/2 tsp salt",
+      "1 tbsp ketchup (optional)",
+      "1 spring onion",
+      "1 tbsp oil",
+      "cooked rice"
+    ],
+    "method": "1. Scramble eggs in oil until just set, then remove.\n2. Stir-fry tomatoes 3 min until saucy.\n3. Add sugar, salt and ketchup.\n4. Return the eggs, toss, and add spring onion. Serve over rice.",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 16,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "China's #1 home dish — protein plus lycopene-rich tomato."
+  },
+  {
+    "name": "Yang Chun Mian (Plain Scallion Noodle Soup)",
+    "category": "Breakfast",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 10,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "100 g thin wheat noodles",
+      "1.5 cups stock",
+      "1 tbsp light soy",
+      "1 tsp lard or sesame oil",
+      "1 spring onion",
+      "1 egg (poached or fried)",
+      "a few greens"
+    ],
+    "method": "1. Put soy, oil and spring onion in a bowl.\n2. Boil noodles 2–3 min, adding greens for the last minute.\n3. Pour hot stock into the bowl, then add the noodles and greens.\n4. Top with the egg.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 14,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Clean and quick; the egg and greens make it a full meal."
+  },
+  {
+    "name": "20-Minute Chicken Pho",
+    "category": "Dinner",
+    "origin": [
+      "Vietnamese"
+    ],
+    "total_minutes": 20,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free"
+    ],
+    "ingredients": [
+      "6 cups chicken stock",
+      "1 onion (halved, charred)",
+      "3 slices ginger (charred)",
+      "1 star anise + 1 cinnamon stick",
+      "2 tbsp fish sauce",
+      "1 tsp sugar",
+      "2 chicken breasts",
+      "300 g flat rice noodles",
+      "bean sprouts, Thai basil, lime, chilli"
+    ],
+    "method": "1. Char onion and ginger in a dry pan 3 min.\n2. Simmer stock with onion, ginger, spices, fish sauce and sugar; poach chicken in it 12 min.\n3. Soak or cook noodles.\n4. Shred chicken into bowls with noodles, ladle over the strained broth, and add herbs, sprouts and lime.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Light and lean."
+  },
+  {
+    "name": "ABC Soup (Pork, Potato, Carrot & Tomato)",
+    "category": "Dinner",
+    "origin": [
+      "Hong Kong",
+      "Malaysian"
+    ],
+    "total_minutes": 75,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free",
+      "Kid-friendly",
+      "Make-ahead",
+      "Thermos-friendly",
+      "Soup"
+    ],
+    "ingredients": [
+      "400 g pork ribs or chicken drumsticks",
+      "2 potatoes, chunks",
+      "2 carrots, chunks",
+      "2 tomatoes, quartered",
+      "1 onion, quartered",
+      "1 corn cob, cut into rounds (optional)",
+      "2 L water",
+      "salt and white pepper"
+    ],
+    "method": "1. Blanch the meat 3 min; drain and rinse.\n2. Simmer meat and onion in the water 30 min.\n3. Add potatoes, carrots, corn and tomatoes; simmer 30–40 min until soft.\n4. Season with salt and pepper.",
+    "calories_per_serve": 290,
+    "protein_g_per_serve": 20,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Naturally sweet, mild veggie soup kids love; potatoes make it filling."
+  },
+  {
+    "name": "Bak Kut Teh (Peppery Pork Rib Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Singaporean",
+      "Malaysian"
+    ],
+    "total_minutes": 75,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free option",
+      "Make-ahead",
+      "Soup"
+    ],
+    "ingredients": [
+      "800 g pork ribs",
+      "2 whole bulbs garlic, cloves separated (unpeeled)",
+      "2 tbsp white peppercorns, lightly crushed",
+      "2 L water",
+      "1 tbsp light soy sauce",
+      "1 tsp dark soy sauce (optional)",
+      "salt",
+      "to serve: rice, youtiao (fried dough sticks), sliced chilli in soy sauce"
+    ],
+    "method": "1. Blanch ribs 3 min; drain and rinse.\n2. Put ribs, garlic and peppercorns (in a spice bag) in the water; boil, then simmer 60 min until tender.\n3. Season with soy sauce and salt.\n4. Serve with rice, youtiao and chilli-soy dip.",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Protein-rich; peppery heat, so reduce pepper for kids."
+  },
+  {
+    "name": "Beef & Broccoli",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 18,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "400 g rump/flank, thinly sliced",
+      "1 tbsp cornflour + 1 tbsp soy (marinade)",
+      "1 large head broccoli, in florets",
+      "2 garlic cloves",
+      "Sauce: 3 tbsp oyster sauce, 1 tbsp soy, 1 tsp sugar, 1/2 cup water, 1 tsp cornflour"
+    ],
+    "method": "1. Toss beef with cornflour and soy.\n2. Blanch broccoli 1.5 min, then drain.\n3. Sear beef on high 2 min in batches and remove.\n4. Fry garlic, add the sauce until it thickens, and toss in the beef and broccoli. Serve with rice.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 34,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "High protein, iron and veg."
+  },
+  {
+    "name": "Beef Hor Fun (Egg Gravy Kway Teow)",
+    "category": "Dinner",
+    "origin": [
+      "Singaporean",
+      "Chinese"
+    ],
+    "total_minutes": 20,
+    "serves": 3,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "400 g fresh flat rice noodles",
+      "250 g beef slices + 1 tsp cornflour + 1 tsp soy",
+      "2 cups choy sum",
+      "2 garlic cloves",
+      "2 cups stock",
+      "1 tbsp oyster sauce",
+      "1 tbsp soy",
+      "2 tbsp cornflour slurry",
+      "1 egg, beaten"
+    ],
+    "method": "1. Char noodles in a hot pan with 1 tsp dark soy 2 min, then plate.\n2. Sear beef 1 min and remove.\n3. Fry garlic, add stock, oyster sauce, soy and greens; boil and thicken with slurry.\n4. Add beef, swirl in the egg, and pour the gravy over the noodles.",
+    "calories_per_serve": 560,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Silky comfort food."
+  },
+  {
+    "name": "Black Pepper Beef",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 4,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "400 g beef, sliced",
+      "1 tbsp soy + 1 tsp cornflour",
+      "1 onion",
+      "1 green + 1 red capsicum",
+      "2 garlic cloves",
+      "Sauce: 2 tbsp oyster sauce, 1 tbsp soy, 1–2 tsp coarse black pepper, 1 tsp sugar, 3 tbsp water"
+    ],
+    "method": "1. Marinate beef.\n2. Sear beef on high 2 min and remove.\n3. Stir-fry onion, capsicum and garlic 2 min.\n4. Add sauce and beef; toss 1 min. Serve with rice.",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Plenty of capsicum (vitamin C)."
+  },
+  {
+    "name": "Budae Jjigae (Korean Army Stew)",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 25,
+    "serves": 4,
+    "tags": [
+      "Soup"
+    ],
+    "ingredients": [
+      "6 cups anchovy or chicken stock",
+      "200 g Spam, sliced",
+      "4 frankfurters, sliced",
+      "150 g pork mince",
+      "1 cup kimchi, chopped",
+      "200 g tofu, sliced",
+      "1 onion, sliced",
+      "100 g mushrooms",
+      "2 packets instant ramen noodles (discard seasoning)",
+      "1 slice cheese",
+      "spring onion",
+      "Sauce: 2 tbsp gochugaru, 1 tbsp gochujang, 2 tbsp soy sauce, 1 tbsp mirin, 3 cloves garlic, ½ tsp pepper"
+    ],
+    "method": "1. Mix the sauce ingredients.\n2. Arrange everything except noodles and cheese in a wide shallow pot; add sauce and stock.\n3. Bring to a boil and simmer 8 min.\n4. Add noodles and cheese; cook 3 min and serve at the table.",
+    "calories_per_serve": 620,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "2 ★★☆☆☆",
+    "nutrition_notes": "Fun shareable treat, but processed meats make it high in sodium; best as an occasional meal."
+  },
+  {
+    "name": "Canh Chua Cá (Vietnamese Sour Fish Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Vietnamese"
+    ],
+    "total_minutes": 25,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free",
+      "Soup"
+    ],
+    "ingredients": [
+      "400 g white fish fillets (basa or barramundi), chunks",
+      "6 cups water or light stock",
+      "2 tbsp tamarind paste",
+      "2 tomatoes, wedges",
+      "1 cup pineapple chunks",
+      "150 g okra, sliced",
+      "2 celery stalks, sliced",
+      "1 cup bean sprouts",
+      "3 tbsp fish sauce",
+      "1–2 tbsp sugar",
+      "2 cloves garlic, fried in oil",
+      "Thai basil or rice paddy herb",
+      "chilli"
+    ],
+    "method": "1. Bring water to a boil and dissolve the tamarind.\n2. Add tomatoes and pineapple; simmer 3 min.\n3. Add fish and poach 4 min.\n4. Add okra and celery for 2 min; season with fish sauce and sugar to balance sweet and sour.\n5. Off the heat, add bean sprouts, herbs and fried garlic.",
+    "calories_per_serve": 230,
+    "protein_g_per_serve": 25,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Lean protein and plenty of veg; great with rice."
+  },
+  {
+    "name": "Cantonese Scrambled Eggs with Prawns",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free"
+    ],
+    "ingredients": [
+      "200 g prawns, peeled",
+      "5 eggs",
+      "1/2 tsp salt",
+      "1 tsp sesame oil",
+      "1/2 tsp cornflour + 1 tbsp water",
+      "spring onion",
+      "white pepper"
+    ],
+    "method": "1. Pat prawns dry and season with salt and pepper.\n2. Sear prawns 1–2 min until just pink and remove.\n3. Whisk eggs with sesame oil, salt and the cornflour slurry; add prawns.\n4. Pour into an oiled pan on medium-low and fold gently until just set. Serve with rice and greens.",
+    "calories_per_serve": 320,
+    "protein_g_per_serve": 28,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "High protein, silky texture."
+  },
+  {
+    "name": "Char Kway Teow",
+    "category": "Dinner",
+    "origin": [
+      "Malaysian",
+      "Singaporean"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "400 g fresh flat rice noodles",
+      "150 g prawns",
+      "1 lap cheong, sliced (optional)",
+      "2 eggs",
+      "2 cups bean sprouts",
+      "garlic chives",
+      "2 garlic cloves",
+      "Sauce: 1 tbsp dark soy, 1 tbsp light soy, 1 tbsp oyster sauce, 1 tsp sugar, 1 tsp chilli paste"
+    ],
+    "method": "1. On the highest heat, fry garlic, prawns and lap cheong 2 min.\n2. Add noodles and sauce and toss 2 min.\n3. Push aside, scramble the eggs and mix through.\n4. Add sprouts and chives; toss 1 min.",
+    "calories_per_serve": 680,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "2 ★★☆☆☆",
+    "nutrition_notes": "Rich and oily street dish — treat meal."
+  },
+  {
+    "name": "Chicken & Corn Soup",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "1 can creamed corn (420 g)",
+      "4 cups chicken stock",
+      "250 g chicken breast, finely diced or shredded rotisserie",
+      "2 eggs, beaten",
+      "1 tbsp cornflour + 2 tbsp water",
+      "1 tsp soy",
+      "spring onion",
+      "white pepper"
+    ],
+    "method": "1. Bring stock and creamed corn to a boil.\n2. Add chicken and simmer 5 min.\n3. Thicken with the slurry.\n4. Drizzle in eggs while stirring slowly into ribbons; season and top with spring onion.",
+    "calories_per_serve": 280,
+    "protein_g_per_serve": 22,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Light and kid-friendly; serve with bread or rice."
+  },
+  {
+    "name": "Chicken & Snow Pea Stir-Fry",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "500 g chicken breast, sliced + 1 tsp cornflour + 1 tsp soy",
+      "200 g snow peas",
+      "1 carrot, sliced",
+      "100 g mushrooms",
+      "2 garlic cloves",
+      "Sauce: 2 tbsp oyster sauce, 1 tbsp soy, 1/3 cup water, 1 tsp cornflour"
+    ],
+    "method": "1. Marinate chicken.\n2. Stir-fry chicken 4 min and remove.\n3. Stir-fry garlic, carrot, mushrooms and snow peas 2–3 min.\n4. Add sauce and chicken; toss until glossy. Serve with rice.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 34,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Lean protein and lots of veg."
+  },
+  {
+    "name": "Classic Egg Drop Soup",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 10,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly",
+      "Vegetarian option",
+      "Gluten-free option",
+      "Soup"
+    ],
+    "ingredients": [
+      "4 cups chicken stock",
+      "½ tsp grated ginger",
+      "1 tsp soy sauce",
+      "½ tsp salt",
+      "¼ tsp white pepper",
+      "½ tsp turmeric (optional, for colour)",
+      "½ cup frozen peas or corn",
+      "2 tbsp cornflour + 3 tbsp water",
+      "3 eggs, beaten",
+      "1 tsp sesame oil",
+      "spring onion"
+    ],
+    "method": "1. Simmer stock with ginger, soy, salt, pepper (and turmeric).\n2. Add peas or corn; cook 2 min.\n3. Thicken with the slurry.\n4. Stir the soup in a circle and slowly pour in the eggs to form ribbons.\n5. Off the heat, add sesame oil and spring onion.",
+    "calories_per_serve": 120,
+    "protein_g_per_serve": 8,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "A 10-minute starter; lighter on protein, so serve alongside a main."
+  },
+  {
+    "name": "Cumin Lamb Stir-Fry",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free option"
+    ],
+    "ingredients": [
+      "500 g lamb leg/backstrap, thinly sliced",
+      "1 tbsp soy + 1 tsp cornflour",
+      "1.5 tbsp ground cumin (or toasted seeds)",
+      "1 tsp chilli flakes",
+      "1 onion",
+      "1 capsicum",
+      "coriander"
+    ],
+    "method": "1. Marinate lamb.\n2. Sear lamb on very high heat 2–3 min and remove.\n3. Fry onion and capsicum 2 min, then add cumin and chilli for 30 sec.\n4. Return the lamb, toss, add coriander, and serve with rice or flatbread.",
+    "calories_per_serve": 460,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Iron and B12 rich."
+  },
+  {
+    "name": "Curry Udon",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 20,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "2 packs udon",
+      "150 g thinly sliced beef or chicken",
+      "1/2 onion, sliced",
+      "2 cups dashi",
+      "2 blocks Japanese curry roux",
+      "1 tbsp soy",
+      "1 tsp cornflour slurry (optional)",
+      "spring onion"
+    ],
+    "method": "1. Fry meat and onion 3 min.\n2. Add dashi and soy and simmer 5 min.\n3. Turn off the heat, dissolve the roux, then simmer 2 min until thick.\n4. Heat udon in boiling water 1 min, drain into bowls and ladle over the curry.",
+    "calories_per_serve": 560,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Roux is high in fat and salt; load up with veg."
+  },
+  {
+    "name": "Dakgalbi Stir-Fry",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 20,
+    "serves": 3,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "500 g chicken thigh, bite-size",
+      "3 cups cabbage, chopped",
+      "1 sweet potato, thin sliced",
+      "1 onion",
+      "2 spring onions",
+      "perilla/sesame leaves (optional)",
+      "Sauce: 2 tbsp gochujang, 1 tbsp gochugaru, 2 tbsp soy, 1 tbsp sugar, 3 garlic cloves"
+    ],
+    "method": "1. Coat chicken in sauce.\n2. Fry sweet potato in oil 4 min (thin slices cook fast).\n3. Add chicken, 6 min.\n4. Add cabbage, onion and spring onion; stir-fry 4 min until cooked.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "High veg; add cheese on top as a treat."
+  },
+  {
+    "name": "Doenjang Jjigae (Soybean Paste Stew)",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 20,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Vegetarian option"
+    ],
+    "ingredients": [
+      "3 cups anchovy/kombu stock",
+      "2.5 tbsp doenjang",
+      "1 zucchini, cubed",
+      "1 potato, small cubes",
+      "1/2 onion",
+      "150 g tofu",
+      "1 chilli",
+      "1 garlic clove"
+    ],
+    "method": "1. Dissolve doenjang in the stock and bring to a boil.\n2. Add potato and onion; simmer 6 min.\n3. Add zucchini, garlic and chilli; 4 min.\n4. Add tofu for 3 min. Serve with rice.",
+    "calories_per_serve": 260,
+    "protein_g_per_serve": 18,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Veg-heavy and fermented soy; one of the healthiest everyday stews."
+  },
+  {
+    "name": "Fish-Fragrant Eggplant (Yu Xiang Qiezi)",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 20,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Vegetarian option"
+    ],
+    "ingredients": [
+      "2 eggplants, cut into batons",
+      "100 g pork mince (or skip)",
+      "1 tbsp doubanjiang",
+      "2 garlic cloves",
+      "1 tsp ginger",
+      "Sauce: 1 tbsp soy, 1 tbsp black vinegar, 1 tbsp sugar, 1 tsp cornflour, 1/3 cup water",
+      "spring onion"
+    ],
+    "method": "1. Microwave eggplant covered 5 min to soften (saves oil).\n2. Pan-fry eggplant in 2 tbsp oil 4 min until browned, then remove.\n3. Fry mince, doubanjiang, garlic and ginger 2 min.\n4. Add sauce and eggplant, simmer 2 min, then add spring onion.",
+    "calories_per_serve": 340,
+    "protein_g_per_serve": 12,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Microwave trick keeps it under 20 min and lower in oil."
+  },
+  {
+    "name": "Garlic Prawns with Snow Peas",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 12,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free option"
+    ],
+    "ingredients": [
+      "400 g peeled prawns",
+      "200 g snow peas",
+      "4 garlic cloves",
+      "1 small chilli (optional)",
+      "Sauce: 1 tbsp soy, 1 tbsp oyster sauce, 1 tsp honey, 1 tsp cornflour, 3 tbsp water"
+    ],
+    "method": "1. Pat prawns dry.\n2. Fry garlic and chilli 30 sec.\n3. Add prawns, 2 min, then snow peas, 1 min.\n4. Add sauce and toss until thick. Serve with rice.",
+    "calories_per_serve": 300,
+    "protein_g_per_serve": 28,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Very lean protein."
+  },
+  {
+    "name": "Ginger-Soy Tofu Steak",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "1 block firm tofu (400 g), cut into 4 slabs",
+      "2 tbsp cornflour",
+      "Sauce: 2 tbsp soy, 1 tbsp mirin, 1 tsp grated ginger, 1 tsp sugar",
+      "spring onion",
+      "steamed greens"
+    ],
+    "method": "1. Press tofu with paper towel 5 min, then dust with cornflour.\n2. Pan-fry 3 min each side until golden.\n3. Add sauce and spoon it over until glazed.\n4. Top with spring onion; serve with rice and greens.",
+    "calories_per_serve": 320,
+    "protein_g_per_serve": 20,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Plant protein and calcium."
+  },
+  {
+    "name": "Gyudon (Beef Rice Bowl)",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "250 g thinly sliced beef (shabu-shabu slices)",
+      "1 onion, sliced",
+      "Sauce: 1/2 cup dashi, 2 tbsp soy, 2 tbsp mirin, 1 tbsp sugar, 1 tsp grated ginger",
+      "2 cups hot rice",
+      "pickled ginger",
+      "optional onsen egg"
+    ],
+    "method": "1. Simmer onion in the sauce 4 min.\n2. Add beef, separate the slices, and simmer 2–3 min.\n3. Skim the foam.\n4. Spoon over rice and top with pickled ginger.",
+    "calories_per_serve": 620,
+    "protein_g_per_serve": 28,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Use lean slices; serve with miso soup and salad."
+  },
+  {
+    "name": "Hiyashi Chuka (Cold Ramen)",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 18,
+    "serves": 2,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "2 servings ramen noodles",
+      "100 g ham or chicken, julienned",
+      "2 eggs (thin omelette, sliced)",
+      "1 cucumber",
+      "1 tomato",
+      "Dressing: 3 tbsp soy, 2 tbsp rice vinegar, 1 tbsp sugar, 1 tsp sesame oil, 2 tbsp water"
+    ],
+    "method": "1. Make the thin omelette and cut into strips.\n2. Cook noodles, rinse in ice water and drain.\n3. Arrange noodles with toppings in rows.\n4. Pour the dressing over and serve chilled.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Great for hot Sydney nights."
+  },
+  {
+    "name": "Honey Garlic Chicken",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 18,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "600 g chicken thigh, bite-size",
+      "2 tbsp cornflour",
+      "4 garlic cloves",
+      "3 tbsp honey",
+      "3 tbsp soy",
+      "1 tbsp rice vinegar",
+      "sesame seeds",
+      "broccoli to serve"
+    ],
+    "method": "1. Toss chicken in cornflour.\n2. Pan-fry in oil 7–8 min until golden and cooked.\n3. Add garlic for 30 sec, then honey, soy and vinegar; bubble 2 min until sticky.\n4. Top with sesame; serve with rice and steamed broccoli.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 34,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Kid favourite; honey adds sugar, so serve with plenty of greens."
+  },
+  {
+    "name": "Hot & Sour Soup (Suan La Tang)",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 20,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Make-ahead",
+      "Soup"
+    ],
+    "ingredients": [
+      "4 cups chicken stock",
+      "150 g pork mince or shredded cooked chicken",
+      "150 g firm tofu, cut into strips",
+      "4 shiitake mushrooms, sliced (fresh or soaked dried)",
+      "½ cup bamboo shoots, julienned",
+      "2 tbsp soy sauce",
+      "3 tbsp Chinkiang black vinegar",
+      "½–1 tsp white pepper",
+      "1 tsp chilli oil (optional)",
+      "2 tbsp cornflour + 3 tbsp water",
+      "2 eggs, beaten",
+      "1 tsp sesame oil",
+      "spring onion"
+    ],
+    "method": "1. Bring stock to a boil; add pork, break it up and simmer 2 min.\n2. Add mushrooms, bamboo shoots and tofu; simmer 3 min.\n3. Season with soy, vinegar and white pepper; thicken with the cornflour slurry.\n4. Drizzle in the eggs while stirring slowly to make ribbons.\n5. Off the heat, add sesame oil, chilli oil and spring onion; adjust sourness and pepper to taste.",
+    "calories_per_serve": 210,
+    "protein_g_per_serve": 16,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Low calorie and protein-rich; the heat comes from white pepper, so go easy for kids."
+  },
+  {
+    "name": "Hot Oil Noodles (You Po Mian)",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "250 g wide wheat noodles",
+      "2 bok choy",
+      "2 garlic cloves, minced",
+      "1 tbsp chilli flakes",
+      "2 spring onions",
+      "2 tbsp soy",
+      "1 tbsp black vinegar",
+      "3 tbsp hot oil"
+    ],
+    "method": "1. Cook noodles and bok choy, then drain into bowls.\n2. Top with garlic, chilli flakes and spring onion.\n3. Pour over smoking-hot oil to sizzle.\n4. Add soy and vinegar and toss.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 16,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Add a fried egg or tofu for protein."
+  },
+  {
+    "name": "Hủ Tiếu Nam Vang (Pork & Prawn Noodle Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Vietnamese"
+    ],
+    "total_minutes": 40,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free",
+      "Soup"
+    ],
+    "ingredients": [
+      "400 g dried rice noodles (hủ tiếu)",
+      "8 cups pork or chicken stock",
+      "1 onion, halved",
+      "200 g pork loin",
+      "200 g pork mince",
+      "12 prawns, peeled",
+      "2 tbsp fish sauce",
+      "1 tsp sugar",
+      "bean sprouts, garlic chives and lettuce",
+      "fried garlic or shallots",
+      "lime"
+    ],
+    "method": "1. Simmer stock with the onion; season with fish sauce and sugar.\n2. Poach pork loin in the stock 15 min; remove and slice.\n3. Cook prawns in the stock 2 min; cook the mince in a ladle of stock until crumbly.\n4. Soak or cook the noodles and divide into bowls.\n5. Top with pork, mince and prawns; ladle over hot broth and serve with sprouts, chives, fried garlic and lime.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Balanced noodle bowl; add extra greens for fibre."
+  },
+  {
+    "name": "Jeyuk Bokkeum (Spicy Pork)",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 15,
+    "serves": 3,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "400 g thinly sliced pork shoulder",
+      "1 onion",
+      "1 carrot",
+      "2 spring onions",
+      "Sauce: 2 tbsp gochujang, 1 tbsp gochugaru, 2 tbsp soy, 1 tbsp sugar, 2 garlic cloves, 1 tsp ginger, 1 tsp sesame oil"
+    ],
+    "method": "1. Mix pork with sauce.\n2. Stir-fry on high 5 min.\n3. Add onion and carrot, 3 min, then spring onion.\n4. Serve with rice and lettuce wraps.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 28,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Wrapping in lettuce adds veg; tone down the chilli for kids."
+  },
+  {
+    "name": "Kenchin-jiru (Japanese Vegetable & Tofu Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 30,
+    "serves": 4,
+    "tags": [
+      "Vegetarian",
+      "Dairy-free",
+      "Make-ahead",
+      "Gluten-free option",
+      "Soup"
+    ],
+    "ingredients": [
+      "1 tbsp sesame oil",
+      "1 carrot, sliced",
+      "10 cm daikon, sliced",
+      "½ burdock root (gobo) or 4 shiitake",
+      "1 taro or potato, chunks",
+      "200 g firm tofu",
+      "5 cups kombu-shiitake dashi",
+      "2 tbsp soy sauce (tamari for GF)",
+      "1 tbsp mirin",
+      "½ tsp salt",
+      "spring onion"
+    ],
+    "method": "1. Stir-fry the root vegetables in sesame oil 3 min.\n2. Crumble in the tofu by hand; fry 1 min.\n3. Add dashi; simmer 15 min, skimming.\n4. Season with soy, mirin and salt; top with spring onion.",
+    "calories_per_serve": 170,
+    "protein_g_per_serve": 9,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Plant-based and fibre-rich, with tofu for protein. Use tamari to make it gluten-free."
+  },
+  {
+    "name": "Kimchi Fried Rice",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian option"
+    ],
+    "ingredients": [
+      "2 cups cold rice",
+      "1 cup aged kimchi, chopped",
+      "2 tbsp kimchi juice",
+      "100 g spam/pork or tofu",
+      "1 tbsp gochujang (optional)",
+      "1 tsp sesame oil",
+      "2 fried eggs",
+      "seaweed"
+    ],
+    "method": "1. Fry protein 2 min, then add kimchi for 2 min.\n2. Add rice, kimchi juice and gochujang; fry 3 min.\n3. Finish with sesame oil.\n4. Top with fried eggs and seaweed.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 16,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Use tofu instead of spam for a 4."
+  },
+  {
+    "name": "Kimchi Udon Stir-Fry",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Vegetarian option"
+    ],
+    "ingredients": [
+      "2 packs udon",
+      "1 cup kimchi",
+      "100 g pork or tofu",
+      "1/2 onion",
+      "1 tbsp gochujang",
+      "1 tbsp soy",
+      "1 tsp sugar",
+      "1 tsp sesame oil",
+      "fried egg (optional)"
+    ],
+    "method": "1. Loosen udon in hot water.\n2. Fry pork/tofu and onion 3 min, then add kimchi for 2 min.\n3. Add udon, gochujang, soy and sugar; toss 2 min.\n4. Finish with sesame oil; top with an egg.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 18,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Speedy and filling; add cabbage for extra veg."
+  },
+  {
+    "name": "Kitsune Udon",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 10,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian option"
+    ],
+    "ingredients": [
+      "2 packs udon",
+      "3 cups dashi",
+      "2 tbsp soy",
+      "1 tbsp mirin",
+      "4 seasoned inari tofu pockets (aburaage)",
+      "spring onion",
+      "kamaboko (optional)",
+      "spinach"
+    ],
+    "method": "1. Simmer dashi with soy and mirin.\n2. Warm the aburaage in the broth 2 min.\n3. Heat udon 1 min and blanch spinach.\n4. Serve udon in the broth topped with tofu, spinach and spring onion.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 16,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Use kombu dashi for vegetarian."
+  },
+  {
+    "name": "Kongnamul-guk (Korean Bean Sprout Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 15,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Vegetarian option",
+      "Gluten-free option",
+      "Soup"
+    ],
+    "ingredients": [
+      "300 g soybean sprouts, rinsed",
+      "6 cups anchovy-kelp stock (kelp only for vegetarian)",
+      "2 cloves garlic, minced",
+      "1 tbsp soup soy sauce",
+      "salt",
+      "1 spring onion, sliced",
+      "½ tsp gochugaru (optional)"
+    ],
+    "method": "1. Bring stock to a boil; add sprouts, cover and cook 5 min without lifting the lid.\n2. Add garlic and soy sauce; simmer 3 min more.\n3. Season with salt; add spring onion and gochugaru.",
+    "calories_per_serve": 80,
+    "protein_g_per_serve": 6,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Very light and refreshing; add tofu or an egg for more protein."
+  },
+  {
+    "name": "Korean Tuna Mayo Rice Bowl",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 8,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "1 cup hot rice",
+      "1 tin tuna (95 g), drained",
+      "1 egg (scrambled or fried)",
+      "1 tbsp mayo",
+      "1 tbsp soy + 1 tsp sugar (sweet soy)",
+      "1/4 onion, sliced",
+      "seaweed snack, crushed"
+    ],
+    "method": "1. Fry onion 2 min in butter/oil, add tuna and warm through.\n2. Scramble the egg.\n3. Top rice with tuna, egg and seaweed.\n4. Drizzle mayo and sweet soy.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Pantry dinner; add cucumber or kimchi for veg."
+  },
+  {
+    "name": "Kung Pao Chicken",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 18,
+    "serves": 4,
+    "tags": [
+      "Contains nuts",
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "500 g chicken thigh, diced",
+      "1 tbsp soy + 1 tsp cornflour",
+      "6 dried chillies",
+      "1 tsp Sichuan pepper",
+      "3 spring onions",
+      "1/3 cup roasted peanuts",
+      "Sauce: 1 tbsp black vinegar, 1 tbsp soy, 1 tsp sugar, 1 tsp cornflour, 3 tbsp water"
+    ],
+    "method": "1. Marinate chicken in soy and cornflour.\n2. Fry chillies and Sichuan pepper in oil 30 sec.\n3. Add chicken and stir-fry 5–6 min.\n4. Add spring onion and sauce, toss until glossy, then stir in peanuts. Serve with rice.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Add diced capsicum/zucchini for more veg. Not for nut-allergy households."
+  },
+  {
+    "name": "Larb Gai (Thai Chicken Salad)",
+    "category": "Dinner",
+    "origin": [
+      "Thai"
+    ],
+    "total_minutes": 15,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free"
+    ],
+    "ingredients": [
+      "500 g chicken mince",
+      "2 tbsp fish sauce",
+      "3 tbsp lime juice",
+      "1 tsp sugar",
+      "2 shallots, sliced",
+      "mint and coriander",
+      "1 tbsp toasted rice powder",
+      "chilli flakes",
+      "lettuce cups",
+      "cucumber"
+    ],
+    "method": "1. Cook mince in a dry pan with 2 tbsp water 5–6 min.\n2. Turn off the heat; add fish sauce, lime, sugar and shallots.\n3. Stir in herbs and rice powder.\n4. Serve in lettuce cups with cucumber and sticky rice.",
+    "calories_per_serve": 300,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Very lean, high protein, fresh herbs."
+  },
+  {
+    "name": "Mee Goreng Mamak",
+    "category": "Dinner",
+    "origin": [
+      "Malaysian"
+    ],
+    "total_minutes": 18,
+    "serves": 3,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "400 g fresh yellow noodles",
+      "150 g chicken or prawns",
+      "1 block firm tofu, cubed",
+      "2 eggs",
+      "1 tomato",
+      "2 cups choy sum or cabbage",
+      "bean sprouts",
+      "Sauce: 2 tbsp kecap manis, 1 tbsp soy, 1 tbsp chilli sauce, 1 tbsp ketchup",
+      "lime"
+    ],
+    "method": "1. Fry tofu until golden, then add chicken and garlic, 3 min.\n2. Push aside, scramble the eggs, then add tomato and greens.\n3. Add noodles and sauce and toss 3 min.\n4. Add sprouts; serve with lime.",
+    "calories_per_serve": 560,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Hearty; the veg and tofu balance the sweet sauce."
+  },
+  {
+    "name": "Miso Soup with Tofu & Wakame",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 10,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly",
+      "Vegetarian option",
+      "Thermos-friendly",
+      "Soup"
+    ],
+    "ingredients": [
+      "4 cups dashi (instant dashi + water, or kombu dashi for vegetarian)",
+      "3–4 tbsp miso paste",
+      "200 g silken or firm tofu, cubed",
+      "1 tbsp dried wakame",
+      "2 spring onions, sliced",
+      "a few mushrooms (optional)"
+    ],
+    "method": "1. Soak wakame in water 5 min; drain.\n2. Heat dashi to a simmer; add tofu (and mushrooms) for 2 min.\n3. Turn the heat low and dissolve the miso through a ladle or strainer; do not boil after this.\n4. Add wakame and spring onion; serve.",
+    "calories_per_serve": 110,
+    "protein_g_per_serve": 8,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Low calorie and probiotic-rich; watch sodium and use less miso for kids."
+  },
+  {
+    "name": "Miyeok-guk (Korean Seaweed Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 25,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly",
+      "Gluten-free option",
+      "Soup"
+    ],
+    "ingredients": [
+      "20 g dried miyeok (wakame)",
+      "200 g beef brisket or rump, thinly sliced (or mussels)",
+      "1 tbsp sesame oil",
+      "2 cloves garlic, minced",
+      "1½ tbsp soup soy sauce (guk-ganjang)",
+      "6 cups water",
+      "salt"
+    ],
+    "method": "1. Soak seaweed 10–15 min; drain, squeeze and cut into bite-size pieces.\n2. Fry beef in sesame oil 2 min; add seaweed and garlic and stir-fry 2 min.\n3. Add soy sauce and water; boil, then simmer 15 min.\n4. Season with salt.",
+    "calories_per_serve": 190,
+    "protein_g_per_serve": 16,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Iron- and iodine-rich; the traditional Korean birthday soup."
+  },
+  {
+    "name": "Nasi Goreng",
+    "category": "Dinner",
+    "origin": [
+      "Indonesian"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "3 cups cold rice",
+      "150 g chicken, diced",
+      "2 shallots + 2 garlic cloves",
+      "1 tsp shrimp paste (optional)",
+      "1–2 tbsp kecap manis",
+      "1 tbsp sambal",
+      "2 fried eggs",
+      "cucumber and tomato"
+    ],
+    "method": "1. Fry shallots, garlic and shrimp paste 1 min.\n2. Add chicken, 4 min.\n3. Add rice, kecap manis and sambal; fry 3–4 min.\n4. Top with fried eggs; serve with cucumber and tomato.",
+    "calories_per_serve": 560,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Add peas/carrot to the rice for more veg."
+  },
+  {
+    "name": "Okonomiyaki (Quick)",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 20,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "1/2 cup flour",
+      "1/2 cup dashi or water",
+      "2 eggs",
+      "3 cups shredded cabbage",
+      "2 spring onions",
+      "100 g bacon or prawns",
+      "okonomi sauce",
+      "Japanese mayo",
+      "bonito flakes/aonori"
+    ],
+    "method": "1. Mix flour, dashi and eggs, then fold in cabbage and spring onion.\n2. Spread into a thick pancake in an oiled pan and lay bacon on top.\n3. Cook on medium 5–6 min, flip, and cook 5 min more.\n4. Top with sauce, mayo and bonito.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 22,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Mostly cabbage; go light on the mayo."
+  },
+  {
+    "name": "Oyakodon (Chicken & Egg Rice Bowl)",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 18,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "2 chicken thighs, bite-size",
+      "1/2 onion, sliced",
+      "3 eggs, lightly beaten",
+      "Sauce: 1/2 cup dashi, 2 tbsp soy, 2 tbsp mirin, 1 tsp sugar",
+      "2 cups hot rice",
+      "spring onion"
+    ],
+    "method": "1. Simmer onion in the sauce 2 min.\n2. Add chicken and simmer 6–7 min until cooked.\n3. Pour the eggs over in two stages, cover 1 min until just set.\n4. Slide over the rice and top with spring onion.",
+    "calories_per_serve": 560,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Balanced one-bowl dinner; add a side of greens."
+  },
+  {
+    "name": "Pad Kra Pao (Thai Basil Chicken)",
+    "category": "Dinner",
+    "origin": [
+      "Thai"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "400 g chicken mince or chopped thigh",
+      "4 garlic cloves + 2 chillies, pounded",
+      "1 cup holy/Thai basil",
+      "1 tbsp oyster sauce",
+      "1 tbsp soy",
+      "1 tsp fish sauce",
+      "1 tsp sugar",
+      "green beans",
+      "fried eggs",
+      "jasmine rice"
+    ],
+    "method": "1. Fry garlic and chilli 30 sec.\n2. Add chicken and break it up; fry 5 min.\n3. Add beans, sauces and sugar, 2 min.\n4. Toss in basil until wilted; serve on rice with a fried egg.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Use 1 chilli for kids; add beans for veg."
+  },
+  {
+    "name": "Pad See Ew",
+    "category": "Dinner",
+    "origin": [
+      "Thai"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "400 g fresh wide rice noodles",
+      "200 g chicken, sliced",
+      "2 cups gai lan (Chinese broccoli), cut",
+      "2 eggs",
+      "2 garlic cloves",
+      "Sauce: 1 tbsp dark soy, 1 tbsp oyster sauce, 1 tbsp light soy, 1 tsp sugar, 1 tsp vinegar"
+    ],
+    "method": "1. Fry garlic and chicken 3 min.\n2. Add gai lan stems, then leaves, 1 min.\n3. Push aside, scramble the eggs.\n4. Add noodles and sauce; toss and let them char 2 min.",
+    "calories_per_serve": 600,
+    "protein_g_per_serve": 28,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Classic Thai takeaway made at home in 15 min."
+  },
+  {
+    "name": "Pork Rib & Lotus Root Soup (Lian Ou Pai Gu Tang)",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 120,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free",
+      "Make-ahead",
+      "Soup"
+    ],
+    "ingredients": [
+      "600 g pork ribs, cut into pieces",
+      "500 g lotus root, peeled and cut into chunks",
+      "2 carrots, chunks (optional)",
+      "4 slices ginger",
+      "2 spring onions",
+      "8 dried red dates (optional)",
+      "1 tbsp goji berries (optional)",
+      "2 L water",
+      "1 tbsp Shaoxing wine",
+      "salt and white pepper"
+    ],
+    "method": "1. Blanch the ribs in boiling water 3 min; drain and rinse.\n2. Put ribs, ginger, spring onion, wine and water in a pot; boil, then simmer covered 45 min.\n3. Add lotus root, carrots and red dates; simmer 45–60 min more (or pressure cook everything 35 min).\n4. Add goji berries for the last 5 min; season with salt and pepper.",
+    "calories_per_serve": 330,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Comforting slow-simmered soup; chill and skim the fat for a lighter version."
+  },
+  {
+    "name": "Pork Shogayaki (Ginger Pork)",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "300 g thinly sliced pork loin",
+      "1/2 onion, sliced",
+      "Sauce: 2 tbsp soy, 2 tbsp mirin, 1 tbsp sake, 1 tbsp grated ginger",
+      "shredded cabbage",
+      "rice"
+    ],
+    "method": "1. Mix the sauce.\n2. Fry onion 2 min, add pork and cook 3–4 min.\n3. Add sauce and toss until glossy.\n4. Serve with a pile of shredded cabbage and rice.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Classic teishoku; shredded cabbage adds crunch and veg."
+  },
+  {
+    "name": "Prawn Vermicelli Salad Bowl (Bún Tôm)",
+    "category": "Dinner",
+    "origin": [
+      "Vietnamese"
+    ],
+    "total_minutes": 18,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free"
+    ],
+    "ingredients": [
+      "150 g rice vermicelli",
+      "300 g prawns",
+      "1 garlic clove + 1 tsp sugar + 1 tsp fish sauce (marinade)",
+      "lettuce, cucumber, carrot, herbs",
+      "Nuoc cham: 2 tbsp fish sauce, 2 tbsp lime, 1 tbsp sugar, 4 tbsp water, chilli, garlic"
+    ],
+    "method": "1. Cook vermicelli 3 min, rinse and drain.\n2. Toss prawns in the marinade and sear 2 min.\n3. Mix the nuoc cham.\n4. Assemble lettuce, noodles, veg, herbs and prawns; pour over the sauce.",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Fresh, high-veg, lean. Add crushed peanuts only if no allergies."
+  },
+  {
+    "name": "Quick Bibimbap",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 20,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Vegetarian option"
+    ],
+    "ingredients": [
+      "2 cups cooked rice",
+      "150 g beef mince + 1 tbsp soy + 1 tsp sugar",
+      "1 carrot, julienned",
+      "1 zucchini, julienned",
+      "2 cups spinach",
+      "1 cup bean sprouts",
+      "2 eggs",
+      "Sauce: 2 tbsp gochujang, 1 tsp sesame oil, 1 tsp sugar, 1 tsp vinegar"
+    ],
+    "method": "1. Blanch sprouts and spinach 1 min, squeeze, and season with sesame oil and salt.\n2. Stir-fry carrot then zucchini, 2 min each.\n3. Fry beef with soy and sugar 4 min, then fry the eggs.\n4. Arrange everything over rice, top with egg and serve with sauce.",
+    "calories_per_serve": 580,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Five vegetables in one bowl."
+  },
+  {
+    "name": "Quick Chicken Adobo (Thigh Strips)",
+    "category": "Dinner",
+    "origin": [
+      "Filipino"
+    ],
+    "total_minutes": 20,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free option"
+    ],
+    "ingredients": [
+      "600 g chicken thigh, cut into strips",
+      "5 garlic cloves, smashed",
+      "1/4 cup soy",
+      "1/4 cup vinegar (cane or white)",
+      "2 bay leaves",
+      "1 tsp peppercorns",
+      "1 tsp brown sugar",
+      "1/3 cup water"
+    ],
+    "method": "1. Brown chicken in a little oil 4 min.\n2. Add garlic for 1 min.\n3. Add soy, vinegar, bay, pepper, sugar and water; simmer uncovered 10–12 min until reduced and glossy.\n4. Serve with rice and steamed greens.",
+    "calories_per_serve": 460,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Strips instead of bone-in pieces keep it under 20 min."
+  },
+  {
+    "name": "Quick Dan Dan Noodles",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Contains nuts",
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "200 g noodles",
+      "150 g pork mince",
+      "1 tbsp hoisin",
+      "2 bok choy",
+      "Sauce: 2 tbsp sesame paste or peanut butter, 2 tbsp soy, 1 tbsp black vinegar, 1–2 tbsp chilli oil, 1/2 tsp Sichuan pepper, 3 tbsp hot water"
+    ],
+    "method": "1. Fry mince with hoisin until crisp, 5 min.\n2. Whisk the sauce in serving bowls.\n3. Cook noodles and bok choy, then drain.\n4. Put noodles in the bowls, top with pork and greens, and toss.",
+    "calories_per_serve": 560,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Rich; keep portions moderate."
+  },
+  {
+    "name": "Quick Kimchi Jjigae",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 20,
+    "serves": 3,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "1.5 cups aged kimchi",
+      "200 g pork belly or shoulder, sliced",
+      "1 block (300 g) tofu, sliced",
+      "1 tbsp gochugaru",
+      "1 tsp sugar",
+      "3 cups water/anchovy stock",
+      "1 spring onion"
+    ],
+    "method": "1. Fry pork in the pot 3 min.\n2. Add kimchi, gochugaru and sugar; fry 2 min.\n3. Add stock and simmer 10 min.\n4. Add tofu for 3 min, then spring onion. Serve with rice.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Fermented veg plus tofu; sodium is high, so keep the broth portion moderate."
+  },
+  {
+    "name": "Quick Laksa (Paste-Based)",
+    "category": "Dinner",
+    "origin": [
+      "Singaporean",
+      "Malaysian"
+    ],
+    "total_minutes": 20,
+    "serves": 3,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "3 tbsp laksa paste",
+      "400 ml coconut milk (or light)",
+      "3 cups chicken stock",
+      "300 g chicken or prawns",
+      "200 g rice vermicelli or hokkien noodles",
+      "tofu puffs",
+      "bean sprouts",
+      "coriander/laksa leaf",
+      "lime"
+    ],
+    "method": "1. Fry paste 2 min until fragrant.\n2. Add stock and coconut milk; simmer 5 min.\n3. Add chicken (sliced) or prawns and tofu puffs; cook 5 min.\n4. Soak noodles, put in bowls with sprouts, and ladle the soup over.",
+    "calories_per_serve": 620,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Use light coconut milk to cut saturated fat."
+  },
+  {
+    "name": "Quick Lu Rou Fan (Braised Pork Rice)",
+    "category": "Dinner",
+    "origin": [
+      "Taiwanese"
+    ],
+    "total_minutes": 20,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "500 g pork mince (or chopped belly)",
+      "4 shallots, sliced (or 3 tbsp fried shallots)",
+      "2 garlic cloves",
+      "3 tbsp soy",
+      "1 tbsp dark soy",
+      "1 tbsp Shaoxing wine",
+      "1 tbsp rock/brown sugar",
+      "1/2 tsp five-spice",
+      "1 cup water",
+      "4 boiled eggs (optional)",
+      "rice",
+      "blanched greens"
+    ],
+    "method": "1. Brown mince well, 5 min.\n2. Add shallots and garlic, 1 min.\n3. Add soy, wine, sugar, five-spice and water; simmer 12 min until rich (add halved boiled eggs).\n4. Spoon over rice with greens and pickles.",
+    "calories_per_serve": 620,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Mince shortcut for a dish that normally braises for hours."
+  },
+  {
+    "name": "Quick Mapo Tofu",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 4,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "1 block (500 g) soft tofu, cubed",
+      "150 g pork mince",
+      "1.5 tbsp doubanjiang",
+      "1 tsp Sichuan pepper (ground)",
+      "2 garlic cloves",
+      "1 cup stock",
+      "1 tsp cornflour slurry",
+      "spring onion"
+    ],
+    "method": "1. Soak tofu in hot salted water while you cook.\n2. Fry mince until browned, then add doubanjiang and garlic for 1 min.\n3. Add stock and drained tofu; simmer 4 min.\n4. Thicken with slurry, then sprinkle Sichuan pepper and spring onion. Serve with rice.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 22,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Tofu + small amount of meat = good protein. Halve the doubanjiang for kids."
+  },
+  {
+    "name": "Quick Shoyu Chicken Ramen",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 25,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Soup"
+    ],
+    "ingredients": [
+      "4 portions fresh or dried ramen noodles",
+      "6 cups chicken stock",
+      "3 tbsp soy sauce",
+      "1 tbsp mirin",
+      "1 tsp grated ginger",
+      "2 cloves garlic, grated",
+      "1 tsp sesame oil",
+      "400 g chicken thigh",
+      "4 soft-boiled eggs (7 min), halved",
+      "2 baby bok choy, halved",
+      "corn, nori and spring onion to top"
+    ],
+    "method": "1. Simmer stock with ginger, garlic, soy, mirin and sesame oil 5 min.\n2. Poach the chicken in the broth 10–12 min; remove and slice.\n3. Blanch bok choy in the broth 1 min.\n4. Cook noodles separately per packet; drain.\n5. Divide noodles into bowls, ladle over broth, and top with chicken, egg, bok choy, corn, nori and spring onion.",
+    "calories_per_serve": 560,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Hearty and high-protein; sodium is high, so dilute the broth slightly for kids."
+  },
+  {
+    "name": "Quick Zhajiangmian",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 18,
+    "serves": 4,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "400 g wheat noodles",
+      "300 g pork mince",
+      "2 tbsp sweet bean sauce (tianmianjiang) or hoisin",
+      "1 tbsp yellow bean/doenjang paste",
+      "1 tsp sugar",
+      "1/2 cup water",
+      "1 cucumber, julienned",
+      "1 carrot, julienned",
+      "bean sprouts"
+    ],
+    "method": "1. Fry mince until browned.\n2. Add the pastes and sugar for 1 min, then water; simmer 5 min until thick.\n3. Cook noodles and blanch sprouts.\n4. Top noodles with sauce and pile on the cucumber, carrot and sprouts; mix.",
+    "calories_per_serve": 560,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Lots of raw veg on top balances the rich sauce."
+  },
+  {
+    "name": "Salmon Teriyaki",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "2 salmon fillets",
+      "pinch salt",
+      "1 tsp flour",
+      "Sauce: 2 tbsp soy, 2 tbsp mirin, 1 tbsp sake or water, 1 tsp sugar",
+      "steamed rice",
+      "broccoli or green beans"
+    ],
+    "method": "1. Salt salmon 5 min, pat dry and dust lightly with flour.\n2. Pan-fry skin-side down 4 min, flip, 3 min.\n3. Add sauce and baste until glossy.\n4. Serve with rice and steamed greens.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Omega-3 rich."
+  },
+  {
+    "name": "Sambal Prawns",
+    "category": "Dinner",
+    "origin": [
+      "Malaysian",
+      "Singaporean"
+    ],
+    "total_minutes": 15,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free"
+    ],
+    "ingredients": [
+      "400 g prawns",
+      "3 tbsp sambal oelek or sambal paste",
+      "1 onion, sliced",
+      "2 garlic cloves",
+      "1 tbsp tamarind paste or lime juice",
+      "1 tsp sugar",
+      "2 tbsp water"
+    ],
+    "method": "1. Fry onion and garlic 2 min.\n2. Add sambal and cook 2 min.\n3. Add prawns, tamarind, sugar and water; cook 3–4 min.\n4. Serve with rice and stir-fried kangkong or cucumber.",
+    "calories_per_serve": 320,
+    "protein_g_per_serve": 28,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Lean protein; adjust the chilli for kids."
+  },
+  {
+    "name": "Singapore Noodles (Curry Vermicelli)",
+    "category": "Dinner",
+    "origin": [
+      "Singaporean",
+      "Chinese"
+    ],
+    "total_minutes": 18,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free option"
+    ],
+    "ingredients": [
+      "200 g rice vermicelli",
+      "200 g prawns",
+      "150 g char siu or chicken",
+      "2 eggs",
+      "1 capsicum",
+      "1 onion",
+      "bean sprouts",
+      "2 tsp curry powder",
+      "2 tbsp soy",
+      "1 tsp sugar"
+    ],
+    "method": "1. Soak vermicelli in hot water 3 min and drain.\n2. Make a thin omelette, slice, and set aside.\n3. Stir-fry prawns and meat 3 min, then add onion and capsicum, 2 min.\n4. Add noodles, curry powder, soy, sugar, sprouts and egg; toss 2 min.",
+    "calories_per_serve": 460,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Famous in HK and Australian takeaway; light on oil."
+  },
+  {
+    "name": "Sinigang na Baboy (Tamarind Pork Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Filipino"
+    ],
+    "total_minutes": 60,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free",
+      "Soup"
+    ],
+    "ingredients": [
+      "600 g pork ribs or belly, chunks",
+      "2 L water",
+      "1 onion, quartered",
+      "2 tomatoes, quartered",
+      "1 daikon radish, sliced",
+      "1 eggplant, sliced",
+      "150 g green beans",
+      "2 cups kangkong or spinach",
+      "2 long green chillies",
+      "1 sachet sinigang mix (or 3 tbsp tamarind paste)",
+      "2 tbsp fish sauce"
+    ],
+    "method": "1. Boil pork with onion and tomatoes; skim, then simmer 40 min until tender.\n2. Add radish 5 min, then eggplant and beans 4 min.\n3. Stir in sinigang mix or tamarind and fish sauce.\n4. Add chillies and greens; cook 1 min.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Loads of vegetables; use leaner ribs to lower the fat."
+  },
+  {
+    "name": "Soto Ayam (Indonesian Turmeric Chicken Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Indonesian"
+    ],
+    "total_minutes": 45,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free",
+      "Contains nuts",
+      "Soup"
+    ],
+    "ingredients": [
+      "600 g bone-in chicken thighs",
+      "8 cups water",
+      "2 lemongrass stalks, bruised",
+      "4 kaffir lime leaves",
+      "2 bay leaves",
+      "Paste: 5 shallots, 4 garlic, 3 cm turmeric (or 1 tsp ground), 2 cm ginger, 3 candlenuts or macadamias, 1 tsp coriander seed",
+      "1 tbsp oil",
+      "salt and sugar",
+      "100 g glass noodles, soaked",
+      "bean sprouts and shredded cabbage",
+      "4 hard-boiled eggs",
+      "fried shallots, lime, sambal"
+    ],
+    "method": "1. Blend the paste; fry in oil 5 min until fragrant.\n2. Add water, chicken, lemongrass, lime and bay leaves; simmer 30 min.\n3. Remove chicken and shred; season the broth with salt and sugar.\n4. Assemble bowls with noodles, sprouts, cabbage, chicken and egg; ladle over broth and top with fried shallots, lime and sambal.",
+    "calories_per_serve": 400,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Fragrant and nourishing; swap candlenuts for an extra shallot to make it nut-free."
+  },
+  {
+    "name": "Soy Sauce Chow Mein",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 3,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "300 g thin egg noodles",
+      "2 cups bean sprouts",
+      "3 spring onions, cut in lengths",
+      "1/2 onion",
+      "Sauce: 2 tbsp light soy, 1 tbsp dark soy, 1 tsp sugar, 1 tsp sesame oil"
+    ],
+    "method": "1. Cook noodles 1–2 min, rinse and drain well.\n2. Fry noodles in oil on high, untouched, 2 min per side to crisp.\n3. Add onion, sprouts and spring onion.\n4. Add sauce and toss 1 min.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 15,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Add chicken or tofu for protein."
+  },
+  {
+    "name": "Steamed Egg with Minced Pork",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 18,
+    "serves": 3,
+    "tags": [
+      "Gluten-free option",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "4 eggs",
+      "1.25 cups warm water or stock",
+      "150 g pork mince + 1 tsp soy + 1/2 tsp cornflour",
+      "pinch salt",
+      "1 tsp soy + 1/2 tsp sesame oil to finish",
+      "spring onion"
+    ],
+    "method": "1. Spread seasoned mince thinly in a shallow dish.\n2. Whisk eggs with water and salt, strain, and pour over the pork.\n3. Cover with a plate and steam on low 12–14 min until just set.\n4. Drizzle soy and sesame oil; top with spring onion. Serve with rice.",
+    "calories_per_serve": 300,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Soft, high protein."
+  },
+  {
+    "name": "Steamed Ginger-Scallion Fish",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free option"
+    ],
+    "ingredients": [
+      "500 g white fish fillets (barramundi, snapper)",
+      "3 slices ginger, julienned",
+      "3 spring onions, julienned",
+      "2 tbsp light soy + 1 tbsp water + 1 tsp sugar",
+      "2 tbsp hot oil"
+    ],
+    "method": "1. Lay fish on a plate with half the ginger.\n2. Steam 8–10 min until just flaking.\n3. Pour off the plate liquid and top with the remaining ginger and spring onion.\n4. Pour over sizzling oil, then the warmed soy mixture. Serve with rice and greens.",
+    "calories_per_serve": 260,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Lean, light and very healthy."
+  },
+  {
+    "name": "Sundubu Jjigae (Soft Tofu Stew)",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free option"
+    ],
+    "ingredients": [
+      "1 tube silken/soft tofu (350 g)",
+      "100 g pork mince or 6 clams/prawns",
+      "1 tbsp gochugaru",
+      "1 garlic clove",
+      "1/2 zucchini",
+      "1.5 cups stock",
+      "1 tbsp soy or fish sauce",
+      "1 egg",
+      "spring onion"
+    ],
+    "method": "1. Fry gochugaru, garlic and pork in 1 tbsp oil 2 min.\n2. Add stock, zucchini and soy; simmer 4 min.\n3. Spoon in big chunks of tofu and simmer 4 min.\n4. Crack in an egg, cook 1 min, add spring onion. Serve bubbling with rice.",
+    "calories_per_serve": 300,
+    "protein_g_per_serve": 22,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Light, protein-rich and warming."
+  },
+  {
+    "name": "Taiwanese Beef Noodle Soup (Niu Rou Mian)",
+    "category": "Dinner",
+    "origin": [
+      "Taiwanese"
+    ],
+    "total_minutes": 150,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Make-ahead",
+      "Soup"
+    ],
+    "ingredients": [
+      "800 g beef shin or brisket, chunks",
+      "1 tbsp oil",
+      "5 slices ginger, 5 cloves garlic, 3 spring onions",
+      "1 onion, 2 tomatoes, chopped",
+      "2 tbsp doubanjiang (chilli bean paste)",
+      "3 tbsp soy sauce + 1 tbsp dark soy",
+      "2 tbsp Shaoxing wine",
+      "1 tbsp rock sugar",
+      "2 star anise, 1 cinnamon stick, 2 bay leaves, 1 tsp Sichuan pepper",
+      "2 L water",
+      "400 g wheat noodles",
+      "bok choy, pickled mustard greens, coriander"
+    ],
+    "method": "1. Blanch the beef 3 min; rinse.\n2. Fry ginger, garlic, spring onion and onion; add doubanjiang 1 min, then tomatoes.\n3. Add beef, wine, soy sauces, sugar, spices and water; simmer 2 hours (or pressure cook 45 min).\n4. Cook noodles and bok choy.\n5. Serve noodles with beef and broth; top with pickled greens and coriander.",
+    "calories_per_serve": 620,
+    "protein_g_per_serve": 40,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Hearty weekend project; even better as leftovers."
+  },
+  {
+    "name": "Teochew Sliced Fish Soup",
+    "category": "Dinner",
+    "origin": [
+      "Singaporean"
+    ],
+    "total_minutes": 18,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free option"
+    ],
+    "ingredients": [
+      "300 g firm white fish, sliced",
+      "4 cups fish/chicken stock",
+      "3 slices ginger",
+      "1 tomato, wedged",
+      "2 cups lettuce or bok choy",
+      "100 g silken tofu",
+      "1 tsp fish sauce",
+      "fried shallots",
+      "rice or thick bee hoon"
+    ],
+    "method": "1. Simmer stock with ginger and tomato 5 min.\n2. Add tofu and fish slices; poach 3–4 min.\n3. Add greens for 1 min and season with fish sauce.\n4. Serve over rice or noodles with fried shallots.",
+    "calories_per_serve": 320,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Hawker favourite and one of the leanest dinners here."
+  },
+  {
+    "name": "Thai Green Curry Chicken",
+    "category": "Dinner",
+    "origin": [
+      "Thai"
+    ],
+    "total_minutes": 20,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free"
+    ],
+    "ingredients": [
+      "3 tbsp green curry paste",
+      "400 ml light coconut milk",
+      "500 g chicken thigh, sliced",
+      "1 zucchini",
+      "1 cup green beans",
+      "1 capsicum",
+      "1 tbsp fish sauce",
+      "1 tsp sugar",
+      "Thai basil",
+      "jasmine rice"
+    ],
+    "method": "1. Fry paste in a little coconut cream 2 min.\n2. Add chicken, 3 min, then the rest of the coconut milk.\n3. Add veg and simmer 8 min.\n4. Season with fish sauce and sugar and add basil.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Light coconut milk and lots of veg keep it balanced."
+  },
+  {
+    "name": "Three-Cup Chicken (San Bei Ji)",
+    "category": "Dinner",
+    "origin": [
+      "Taiwanese"
+    ],
+    "total_minutes": 20,
+    "serves": 3,
+    "tags": [
+      "Dairy-free"
+    ],
+    "ingredients": [
+      "600 g chicken thigh, bite-size",
+      "10 slices ginger",
+      "10 garlic cloves",
+      "2 tbsp sesame oil",
+      "3 tbsp soy",
+      "1 tbsp dark soy",
+      "3 tbsp Shaoxing wine",
+      "1 tsp sugar",
+      "1 big handful Thai basil"
+    ],
+    "method": "1. Fry ginger and garlic in sesame oil on medium 2 min.\n2. Add chicken and sear 5 min.\n3. Add soy, dark soy, wine and sugar; cover and simmer 8–10 min, then reduce to a glaze.\n4. Toss in basil and serve with rice and greens.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Bold and aromatic; serve with a big plate of greens."
+  },
+  {
+    "name": "Tinolang Manok (Ginger Chicken Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Filipino"
+    ],
+    "total_minutes": 40,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free",
+      "Kid-friendly",
+      "Soup"
+    ],
+    "ingredients": [
+      "800 g bone-in chicken pieces",
+      "1 tbsp oil",
+      "1 onion, sliced",
+      "4 cloves garlic",
+      "5 cm ginger, julienned",
+      "2 tbsp fish sauce",
+      "6 cups water",
+      "1 green papaya or 2 chayote, wedges",
+      "2 cups moringa (malunggay) or baby spinach",
+      "pepper"
+    ],
+    "method": "1. Sauté garlic, onion and ginger in oil.\n2. Add chicken and fish sauce; cook 5 min.\n3. Add water; simmer 25 min.\n4. Add papaya or chayote; cook 8 min until tender.\n5. Stir in the greens and season.",
+    "calories_per_serve": 300,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Clean, gingery broth with lean protein; a great cold-season soup."
+  },
+  {
+    "name": "Tom Kha Gai (Thai Coconut Chicken Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Thai"
+    ],
+    "total_minutes": 25,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free",
+      "Soup"
+    ],
+    "ingredients": [
+      "400 ml coconut milk",
+      "2 cups chicken stock",
+      "400 g chicken breast or thigh, sliced",
+      "2 lemongrass stalks, bruised",
+      "6 slices galangal or ginger",
+      "5 kaffir lime leaves, torn",
+      "200 g mushrooms",
+      "1 tomato, wedges (optional)",
+      "3 tbsp fish sauce",
+      "3 tbsp lime juice",
+      "1 tsp sugar",
+      "chilli and coriander"
+    ],
+    "method": "1. Simmer stock with lemongrass, galangal and lime leaves 5 min.\n2. Add coconut milk and bring to a gentle simmer.\n3. Add chicken, mushrooms and tomato; cook 8 min.\n4. Off the heat, season with fish sauce, sugar and lime; garnish with coriander and chilli.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Rich and creamy from coconut milk; use light coconut milk to cut calories."
+  },
+  {
+    "name": "Tom Yum Prawn Soup",
+    "category": "Dinner",
+    "origin": [
+      "Thai"
+    ],
+    "total_minutes": 15,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Gluten-free"
+    ],
+    "ingredients": [
+      "4 cups chicken stock",
+      "2 lemongrass stalks (bruised)",
+      "4 slices galangal/ginger",
+      "4 kaffir lime leaves",
+      "200 g mushrooms",
+      "300 g prawns",
+      "1 tomato",
+      "2 tbsp fish sauce",
+      "2–3 tbsp lime juice",
+      "1 tbsp nam prik pao (chilli paste)",
+      "coriander"
+    ],
+    "method": "1. Simmer stock with lemongrass, galangal and lime leaves 5 min.\n2. Add mushrooms and tomato, 3 min.\n3. Add prawns and chilli paste, 2–3 min.\n4. Off the heat, add fish sauce and lime; top with coriander.",
+    "calories_per_serve": 220,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Very low calorie, high protein; add rice for a full meal."
+  },
+  {
+    "name": "Tomato & Egg Drop Soup (Xihongshi Jidan Tang)",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly",
+      "Vegetarian option",
+      "Gluten-free option",
+      "Soup"
+    ],
+    "ingredients": [
+      "3 ripe tomatoes, cut into wedges",
+      "1 tbsp oil",
+      "1 tbsp tomato paste (optional)",
+      "4 cups chicken or vegetable stock",
+      "3 eggs, beaten",
+      "1 tsp salt",
+      "½ tsp sugar",
+      "1 tbsp cornflour + 2 tbsp water",
+      "white pepper",
+      "½ tsp sesame oil",
+      "spring onion"
+    ],
+    "method": "1. Fry the tomatoes (and tomato paste) in oil 3–4 min until soft and juicy.\n2. Add stock; simmer 5 min and season with salt, sugar and white pepper.\n3. Thicken lightly with the slurry.\n4. Pour the eggs in a thin stream, wait 10 seconds, then stir gently.\n5. Finish with sesame oil and spring onion.",
+    "calories_per_serve": 150,
+    "protein_g_per_serve": 9,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Light, cheap and fast; pair with rice and a protein dish for a full meal."
+  },
+  {
+    "name": "Tomato Egg Noodles",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "200 g wheat noodles",
+      "4 eggs",
+      "3 tomatoes, cut in wedges",
+      "2 cups stock or water",
+      "1 tbsp soy",
+      "1 tsp sugar",
+      "spring onion",
+      "bok choy"
+    ],
+    "method": "1. Scramble eggs and set aside.\n2. Fry tomatoes 3 min until soft, then add stock, soy and sugar and simmer 3 min.\n3. Cook noodles and bok choy separately and drain.\n4. Return eggs to the tomato broth and ladle over the noodles.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 20,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Cheap, comforting, kid-approved."
+  },
+  {
+    "name": "Tonjiru (Pork & Vegetable Miso Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 30,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Make-ahead",
+      "Thermos-friendly",
+      "Soup"
+    ],
+    "ingredients": [
+      "200 g thinly sliced pork belly or shoulder",
+      "1 tsp sesame oil",
+      "1 carrot, half-moons",
+      "10 cm daikon, quarter-moons",
+      "1 potato or 100 g taro, chunks",
+      "½ onion, sliced",
+      "100 g konnyaku (optional)",
+      "5 cups dashi",
+      "4 tbsp miso",
+      "spring onion",
+      "shichimi togarashi (optional)"
+    ],
+    "method": "1. Fry the pork in sesame oil until no longer pink.\n2. Add carrot, daikon, potato and onion; stir 2 min.\n3. Add dashi; simmer 15 min until the veg are tender, skimming foam.\n4. Off the heat, dissolve the miso; top with spring onion and shichimi.",
+    "calories_per_serve": 260,
+    "protein_g_per_serve": 15,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "A one-bowl meal packed with root veg; great in a thermos."
+  },
+  {
+    "name": "Tteokguk (Korean Rice Cake Soup)",
+    "category": "Dinner",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 25,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly",
+      "Soup"
+    ],
+    "ingredients": [
+      "500 g sliced rice cakes (tteok), soaked 10 min",
+      "200 g beef, thinly sliced",
+      "1 tsp sesame oil",
+      "2 cloves garlic, minced",
+      "6 cups beef or anchovy stock",
+      "1 tbsp soup soy sauce",
+      "2 eggs, beaten",
+      "1 sheet roasted gim (nori), shredded",
+      "spring onion",
+      "salt and pepper"
+    ],
+    "method": "1. Brown the beef with garlic and sesame oil.\n2. Add stock and soy sauce; simmer 10 min.\n3. Add rice cakes; cook 4–5 min until they float and soften.\n4. Drizzle in the beaten egg and stir gently; season.\n5. Serve topped with gim and spring onion.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 20,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Carb-heavy and filling; add a vegetable side dish."
+  },
+  {
+    "name": "Vietnamese Caramel Pork Mince",
+    "category": "Dinner",
+    "origin": [
+      "Vietnamese"
+    ],
+    "total_minutes": 15,
+    "serves": 4,
+    "tags": [
+      "Gluten-free option",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "500 g pork mince",
+      "2 shallots + 2 garlic cloves",
+      "2 tbsp fish sauce",
+      "1.5 tbsp brown sugar",
+      "1 tsp dark soy",
+      "black pepper",
+      "spring onion",
+      "rice",
+      "cucumber, tomato and herbs"
+    ],
+    "method": "1. Melt sugar in the pan until amber (1–2 min).\n2. Add shallot and garlic, then the pork, and break it up.\n3. Add fish sauce and dark soy; cook 6–7 min until sticky.\n4. Top with pepper and spring onion; serve with rice and fresh veg.",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Sweet-savoury kid hit; pair with plenty of greens."
+  },
+  {
+    "name": "Winter Melon & Pork Meatball Soup",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 25,
+    "serves": 4,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly",
+      "Gluten-free option",
+      "Soup"
+    ],
+    "ingredients": [
+      "600 g winter melon, peeled and sliced",
+      "250 g pork mince",
+      "1 tbsp soy sauce",
+      "1 tsp cornflour",
+      "1 tsp grated ginger",
+      "1 spring onion, finely chopped",
+      "½ tsp sesame oil",
+      "5 cups chicken stock or water",
+      "2 tbsp dried shrimp (optional)",
+      "salt and white pepper",
+      "coriander"
+    ],
+    "method": "1. Mix pork with soy, cornflour, ginger, spring onion, sesame oil and 1 tbsp water; stir in one direction until sticky.\n2. Bring stock (and dried shrimp) to a boil; add winter melon and simmer 8 min.\n3. Shape small meatballs and drop them in; simmer 6–8 min until cooked and the melon is translucent.\n4. Season with salt and white pepper; top with coriander.",
+    "calories_per_serve": 230,
+    "protein_g_per_serve": 18,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Very light and hydrating; the meatballs are a hit with kids."
+  },
+  {
+    "name": "Wonton Soup (Frozen Wontons)",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "16–20 frozen pork/prawn wontons",
+      "4 cups chicken stock",
+      "1 tsp soy",
+      "1/2 tsp sesame oil",
+      "2 bok choy or a handful of spinach",
+      "spring onion",
+      "white pepper"
+    ],
+    "method": "1. Bring stock to a boil and season with soy and sesame oil.\n2. Add wontons and simmer 5–6 min until they float and are cooked.\n3. Add greens for 1 min.\n4. Serve topped with spring onion and white pepper.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 20,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Choose low-salt stock; add noodles for hungry kids."
+  },
+  {
+    "name": "Yakisoba",
+    "category": "Dinner",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "2 packs yakisoba/ramen noodles (fresh)",
+      "150 g pork belly slices or chicken",
+      "2 cups cabbage, chopped",
+      "1 carrot",
+      "1/2 onion",
+      "bean sprouts",
+      "3 tbsp yakisoba sauce (or 1 tbsp Worcestershire + 1 tbsp oyster + 1 tbsp ketchup)",
+      "aonori, pickled ginger"
+    ],
+    "method": "1. Loosen noodles with hot water.\n2. Stir-fry pork 3 min, then add onion, carrot and cabbage, 3 min.\n3. Add noodles, sprouts and sauce; toss 2 min.\n4. Top with aonori and pickled ginger.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Cabbage-heavy; use chicken to make it leaner."
+  },
+  {
+    "name": "Yangzhou Fried Rice with Prawns",
+    "category": "Dinner",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 3,
+    "tags": [
+      "Dairy-free",
+      "Kid-friendly"
+    ],
+    "ingredients": [
+      "3 cups cold cooked rice",
+      "150 g peeled prawns",
+      "3 eggs",
+      "1 cup frozen peas/corn/carrot",
+      "100 g char siu or ham (optional)",
+      "2 spring onions",
+      "1.5 tbsp soy",
+      "1 tbsp oil"
+    ],
+    "method": "1. Scramble eggs and set aside.\n2. Stir-fry prawns 2 min and set aside.\n3. Fry veg 2 min, add rice and toss 3 min.\n4. Return eggs and prawns, add soy and spring onion, and toss.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Skip char siu and add extra veg to raise the rating."
+  },
+  {
+    "name": "Banh Mi Chicken Roll",
+    "category": "School Lunch",
+    "origin": [
+      "Vietnamese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "No reheating",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "2 small baguettes/rolls",
+      "150 g cooked chicken",
+      "Quick pickle: 1 carrot + 1/4 daikon (julienned), 2 tbsp rice vinegar, 1 tsp sugar, pinch salt",
+      "cucumber",
+      "coriander",
+      "1 tbsp mayo",
+      "1 tsp soy"
+    ],
+    "method": "1. Toss carrot/daikon with vinegar, sugar and salt; leave 10 min.\n2. Toss chicken with soy.\n3. Spread mayo in the rolls; fill with chicken, drained pickle, cucumber and coriander.\n4. Wrap firmly in baking paper.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 28,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Quick pickles add crunch and veg."
+  },
+  {
+    "name": "Beef Bulgogi Rice Box",
+    "category": "School Lunch",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 18,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "250 g very thinly sliced beef (hot-pot or BBQ slices)",
+      "2 tbsp soy",
+      "1 tbsp sugar or 1/4 grated pear",
+      "1 garlic clove",
+      "1 tsp sesame oil",
+      "1/2 onion",
+      "2 cups cooked rice",
+      "steamed broccoli"
+    ],
+    "method": "1. Mix beef with soy, sugar/pear, garlic and sesame oil; rest 5 min.\n2. Stir-fry the onion 1 min, then add beef and cook 3–4 min on high.\n3. Steam broccoli.\n4. Pack beef on rice with broccoli.",
+    "calories_per_serve": 540,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Iron-rich; thin slices cook in minutes."
+  },
+  {
+    "name": "Char Siu Bao (Frozen) & Veg Sticks",
+    "category": "School Lunch",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 12,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "2 frozen char siu bao",
+      "cucumber and carrot sticks",
+      "1 piece fruit"
+    ],
+    "method": "1. Steam bao from frozen 10–12 min (or microwave covered with a damp towel 1.5 min).\n2. Cool on a rack so the bao doesn't get soggy.\n3. Pack with veg sticks and fruit.",
+    "calories_per_serve": 400,
+    "protein_g_per_serve": 13,
+    "nutrition_rating": "2 ★★☆☆☆",
+    "nutrition_notes": "Treat lunch: sweeter filling and refined flour; balance with veg."
+  },
+  {
+    "name": "Chicken Rice Paper Rolls",
+    "category": "School Lunch",
+    "origin": [
+      "Vietnamese"
+    ],
+    "total_minutes": 20,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "No reheating",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "8 rice paper sheets",
+      "50 g rice vermicelli",
+      "150 g cooked chicken, shredded",
+      "lettuce",
+      "carrot and cucumber strips",
+      "mint (optional)",
+      "Dip: 2 tbsp hoisin + 1 tbsp water (instead of peanut sauce)"
+    ],
+    "method": "1. Soak vermicelli in boiling water 3 min, then drain.\n2. Dip one rice paper in warm water for 5 seconds and lay it flat.\n3. Add lettuce, noodles, chicken and veg; fold in the sides and roll tightly.\n4. Pack in a single layer with damp paper towel; dip in a separate pot.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 24,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Fresh, high-veg, lean protein. Use the hoisin dip so it's nut-free."
+  },
+  {
+    "name": "Chicken Soboro 3-Colour Bento",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Make-ahead",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "250 g chicken mince",
+      "2 tbsp soy sauce",
+      "1 tbsp mirin",
+      "1 tsp sugar",
+      "1 tsp grated ginger",
+      "2 eggs + pinch sugar",
+      "1/2 cup frozen peas or snow peas",
+      "2 cups cooked rice"
+    ],
+    "method": "1. Cook mince with soy, mirin, sugar and ginger, stirring with chopsticks into fine crumbs, 5–6 min until dry.\n2. Scramble eggs with a pinch of sugar into fine crumbs.\n3. Blanch peas 2 min.\n4. Lay rice in the box and top with three stripes: chicken, egg, peas.",
+    "calories_per_serve": 480,
+    "protein_g_per_serve": 30,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Lean protein, veg and carbs in one box. Double the batch and use for dinner."
+  },
+  {
+    "name": "Chicken Teriyaki Rice Box",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 18,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Make-ahead",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "2 chicken thighs (about 300 g), cut in strips",
+      "2 tbsp soy sauce",
+      "2 tbsp mirin",
+      "1 tbsp sugar",
+      "1 tsp oil",
+      "2 cups cooked rice",
+      "steamed green beans",
+      "carrot sticks"
+    ],
+    "method": "1. Pan-fry chicken in oil 6–7 min until browned and cooked through.\n2. Add soy, mirin and sugar; simmer 2 min until sticky.\n3. Steam beans 3 min.\n4. Pack chicken on rice with beans and carrot sticks; cool before closing.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Homemade sauce has less sugar than bottled teriyaki."
+  },
+  {
+    "name": "Cold Japchae (Glass Noodles)",
+    "category": "School Lunch",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 20,
+    "serves": 2,
+    "tags": [
+      "Make-ahead",
+      "No reheating",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "120 g sweet potato glass noodles",
+      "150 g beef strips or tofu",
+      "1 carrot, julienned",
+      "1 handful spinach",
+      "1/2 onion, sliced",
+      "Sauce: 3 tbsp soy, 1 tbsp sugar, 1 tbsp sesame oil, 1 garlic clove"
+    ],
+    "method": "1. Boil noodles 6 min, rinse, and snip shorter.\n2. Stir-fry beef with 1 tbsp of the sauce 3 min; set aside.\n3. Stir-fry onion and carrot 2 min, then wilt the spinach.\n4. Toss everything with the rest of the sauce. Tastes good cold.",
+    "calories_per_serve": 430,
+    "protein_g_per_serve": 18,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Veg-heavy; check your school's sesame policy."
+  },
+  {
+    "name": "Cold Soy-Vinegar Noodles with Chicken & Cucumber",
+    "category": "School Lunch",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Make-ahead",
+      "No reheating",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "200 g wheat noodles",
+      "150 g cooked chicken (rotisserie), shredded",
+      "1 Lebanese cucumber, julienned",
+      "1 carrot, julienned",
+      "Sauce: 2 tbsp light soy, 1 tbsp black vinegar, 1 tsp sugar, 1 tsp sesame oil"
+    ],
+    "method": "1. Cook noodles per pack, rinse in cold water and drain well.\n2. Mix the sauce.\n3. Toss noodles with sauce, then top with chicken, cucumber and carrot.\n4. Pack in a sealed container with an ice pack.",
+    "calories_per_serve": 460,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Nut-free version of Chinese cold noodles (no peanut or sesame paste)."
+  },
+  {
+    "name": "Gyeran Mari (Korean Rolled Omelette) Box",
+    "category": "School Lunch",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 12,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "3 eggs",
+      "2 tbsp finely chopped carrot",
+      "1 tbsp spring onion",
+      "pinch salt",
+      "oil",
+      "1 cup cooked rice",
+      "apple slices"
+    ],
+    "method": "1. Whisk eggs with salt, carrot and spring onion.\n2. Pour half into an oiled pan on medium-low; when nearly set, roll up.\n3. Push to the edge, pour remaining egg, let it join, and roll again.\n4. Rest, slice and pack with rice and fruit.",
+    "calories_per_serve": 360,
+    "protein_g_per_serve": 17,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Simple protein; veg is hidden inside."
+  },
+  {
+    "name": "Hainanese-Style Chicken Rice Box",
+    "category": "School Lunch",
+    "origin": [
+      "Singaporean"
+    ],
+    "total_minutes": 20,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "1 chicken breast (about 300 g)",
+      "3 slices ginger",
+      "1 spring onion",
+      "2 cups cooked jasmine rice",
+      "cucumber slices",
+      "Ginger-scallion dip: 1 tbsp grated ginger, 1 spring onion (chopped), pinch salt, 1 tbsp hot oil"
+    ],
+    "method": "1. Simmer chicken with ginger and spring onion in water to cover, 12–14 min, then rest 3 min.\n2. Pour hot oil over the ginger, spring onion and salt to make the dip.\n3. Slice chicken thinly.\n4. Pack over rice with cucumber; put the dip in a small leak-proof pot.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 34,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Poached = lean. Pack with an ice pack."
+  },
+  {
+    "name": "Inari Sushi",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 10,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "No reheating",
+      "Nut-free",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "1 tin/pack seasoned inari tofu pockets (8–10)",
+      "2 cups cooked sushi rice",
+      "2 tbsp sushi seasoning",
+      "1 tbsp toasted sesame or furikake",
+      "finely diced cucumber"
+    ],
+    "method": "1. Mix warm rice with sushi seasoning, then add sesame/furikake and cucumber.\n2. Gently squeeze excess liquid from the pockets.\n3. Stuff each pocket with a ball of rice.\n4. Pack with an edamame or fruit side.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 10,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Sweet-ish; pair with a protein side like edamame or egg."
+  },
+  {
+    "name": "Kecap Manis Chicken Skewers with Rice",
+    "category": "School Lunch",
+    "origin": [
+      "Indonesian"
+    ],
+    "total_minutes": 18,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "300 g chicken thigh, cubed",
+      "2 tbsp kecap manis",
+      "1 tsp soy",
+      "1 garlic clove, grated",
+      "short skewers",
+      "2 cups cooked rice",
+      "cucumber and tomato"
+    ],
+    "method": "1. Toss chicken with kecap manis, soy and garlic.\n2. Thread onto short skewers (snip off the sharp ends).\n3. Pan-grill 8–10 min, turning, until charred and cooked.\n4. Pack with rice and cucumber/tomato.",
+    "calories_per_serve": 500,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Satay-style flavour without peanut sauce."
+  },
+  {
+    "name": "Pan-Fried Chicken Katsu Sando",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 20,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "1 chicken breast, butterflied and halved (thin)",
+      "1 egg",
+      "3 tbsp flour",
+      "1/2 cup panko",
+      "3 tbsp oil",
+      "4 slices bread",
+      "shredded cabbage",
+      "2 tbsp tonkatsu sauce"
+    ],
+    "method": "1. Coat the thin chicken pieces in flour, then egg, then panko.\n2. Shallow-fry in oil 3–4 min each side until golden and cooked.\n3. Drain and cool 3 min.\n4. Spread sauce on bread; add cabbage and katsu, press and cut.",
+    "calories_per_serve": 560,
+    "protein_g_per_serve": 32,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Shallow-fried, not deep-fried; cabbage adds veg."
+  },
+  {
+    "name": "Pork & Chive Dumplings (Frozen) Box",
+    "category": "School Lunch",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 12,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free",
+      "Thermos-friendly"
+    ],
+    "ingredients": [
+      "8–10 frozen pork & chive dumplings",
+      "1 tsp oil",
+      "1/4 cup water",
+      "Dip: 1 tbsp soy + 1 tsp vinegar",
+      "cucumber sticks",
+      "mandarin"
+    ],
+    "method": "1. Fry dumplings flat-side down in oil 2 min.\n2. Add water, cover and steam 6–7 min until the water is gone.\n3. Uncover and crisp 1 min.\n4. Pack in a pre-warmed thermos or cool them; dip in a mini pot.",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 18,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Choose a brand with more veg; sodium is moderate."
+  },
+  {
+    "name": "Quick Tuna Kimbap",
+    "category": "School Lunch",
+    "origin": [
+      "Korean"
+    ],
+    "total_minutes": 20,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "No reheating",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "2 cups cooked rice + 1 tsp sesame oil + pinch salt",
+      "3 nori sheets",
+      "1 tin tuna + 1 tbsp mayo",
+      "1 carrot, julienned",
+      "2 eggs (thin omelette, sliced)",
+      "1 Lebanese cucumber, cut in strips",
+      "yellow pickled radish (optional)"
+    ],
+    "method": "1. Season rice with sesame oil and salt.\n2. Stir-fry carrot 2 min; cook the eggs as a thin omelette and slice into strips.\n3. Spread rice over 2/3 of each nori, line up fillings, roll tightly using a mat.\n4. Brush the roll with sesame oil and slice into 2 cm rounds.",
+    "calories_per_serve": 470,
+    "protein_g_per_serve": 21,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Lots of colour; check your school's policy on sesame before packing."
+  },
+  {
+    "name": "Salmon & Cucumber Onigiri",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "No reheating",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "2 cups cooked short-grain rice (warm)",
+      "1 small tin salmon (drained) or 100 g cooked salmon",
+      "1 tbsp Japanese mayo",
+      "1/4 Lebanese cucumber, finely diced",
+      "pinch salt",
+      "2 nori sheets, cut in strips"
+    ],
+    "method": "1. Mix salmon, mayo and cucumber.\n2. Wet and salt your hands, take 1/2 cup rice, press a hollow and add 1 tbsp filling.\n3. Close and shape into a triangle; makes 4.\n4. Wrap a nori strip around the base just before packing (or pack nori separately so it stays crisp).",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 20,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Good omega-3 and protein; add fruit + cherry tomatoes on the side for veg."
+  },
+  {
+    "name": "Scallion Pancake Egg Wrap",
+    "category": "School Lunch",
+    "origin": [
+      "Taiwanese"
+    ],
+    "total_minutes": 10,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "1 frozen scallion pancake (cong you bing) or roti",
+      "1 egg",
+      "1 slice ham or cheese",
+      "lettuce",
+      "1 tsp sweet soy or tomato sauce"
+    ],
+    "method": "1. Pan-fry the frozen pancake 2 min each side.\n2. Pour a beaten egg into the pan, lay the pancake on top, and cook 1 min until the egg sticks.\n3. Flip; add ham/cheese and lettuce.\n4. Roll up tightly and cut in half; wrap in baking paper.",
+    "calories_per_serve": 430,
+    "protein_g_per_serve": 15,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Pancakes are oily; add fruit and veg sticks on the side."
+  },
+  {
+    "name": "Soba Noodle Salad with Edamame",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "No reheating",
+      "Nut-free",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "150 g soba",
+      "1 cup frozen shelled edamame",
+      "1 carrot, julienned",
+      "1 cucumber, sliced",
+      "Dressing: 2 tbsp soy, 1 tbsp rice vinegar, 1 tsp honey, 1 tsp sesame oil"
+    ],
+    "method": "1. Cook soba 4–5 min and add edamame for the last 2 min.\n2. Rinse in cold water and drain.\n3. Toss with veg and dressing.\n4. Pack chilled with an ice pack.",
+    "calories_per_serve": 420,
+    "protein_g_per_serve": 20,
+    "nutrition_rating": "5 ★★★★★",
+    "nutrition_notes": "Buckwheat + soy protein = high fibre and plant protein."
+  },
+  {
+    "name": "Tamago Sando (Egg Sandwich)",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "4 eggs",
+      "2 tbsp Japanese mayo",
+      "pinch salt and sugar",
+      "4 slices soft bread (wholemeal if possible)",
+      "butter"
+    ],
+    "method": "1. Boil eggs 10 min, then cool in iced water and peel.\n2. Mash with mayo, salt and sugar.\n3. Butter the bread, fill thickly and press.\n4. Trim crusts (optional), cut in half, and wrap tightly.",
+    "calories_per_serve": 400,
+    "protein_g_per_serve": 17,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Wholemeal bread lifts fibre; add carrot sticks."
+  },
+  {
+    "name": "Tamagoyaki Bento",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 1,
+    "tags": [
+      "Kid-friendly",
+      "No reheating",
+      "Nut-free",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "3 eggs",
+      "1 tsp sugar",
+      "1 tsp soy sauce",
+      "1 tbsp water",
+      "oil",
+      "1 cup cooked rice",
+      "steamed broccoli florets",
+      "cherry tomatoes"
+    ],
+    "method": "1. Whisk eggs, sugar, soy and water.\n2. Oil a small pan on medium-low; pour a thin layer, cook until just set, roll to one side.\n3. Repeat 3–4 layers, rolling each time; rest 2 min and slice.\n4. Pack with rice, broccoli (microwave 2 min) and tomatoes; cool before closing the lid.",
+    "calories_per_serve": 380,
+    "protein_g_per_serve": 16,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Balanced protein + carbs; lightly sweet so kids like it."
+  },
+  {
+    "name": "Tuna Mayo Onigirazu (Rice Sandwich)",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "No reheating",
+      "Nut-free"
+    ],
+    "ingredients": [
+      "2 nori sheets",
+      "2 cups cooked rice",
+      "1 tin tuna (95 g), drained",
+      "1 tbsp mayo",
+      "2 lettuce leaves",
+      "2 slices cheese",
+      "cucumber slices"
+    ],
+    "method": "1. Put nori diamond-side on cling wrap; spread 1/2 cup rice in a square in the centre.\n2. Layer lettuce, cheese, tuna mayo, cucumber, then another 1/2 cup rice.\n3. Fold the nori corners in, wrap tightly in cling wrap, rest 2 min.\n4. Cut in half through the wrap.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 22,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Sandwich-style so it is easy for kids to hold."
+  },
+  {
+    "name": "Vegetable Egg Fried Rice",
+    "category": "School Lunch",
+    "origin": [
+      "Chinese"
+    ],
+    "total_minutes": 12,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free",
+      "Thermos-friendly",
+      "Vegetarian"
+    ],
+    "ingredients": [
+      "2 cups cold cooked rice",
+      "2 eggs",
+      "1 cup frozen mixed veg (peas, corn, carrot)",
+      "1 spring onion",
+      "1 tbsp soy sauce",
+      "1 tsp oil"
+    ],
+    "method": "1. Scramble eggs in oil and set aside.\n2. Stir-fry the frozen veg 2 min.\n3. Add rice, break up clumps and fry 3 min.\n4. Return the eggs, add soy and spring onion, and toss. Pack hot in a pre-warmed thermos or cool fully then refrigerate.",
+    "calories_per_serve": 450,
+    "protein_g_per_serve": 14,
+    "nutrition_rating": "3 ★★★☆☆",
+    "nutrition_notes": "Use brown rice to lift fibre to a 4."
+  },
+  {
+    "name": "Yaki Udon with Chicken & Veg",
+    "category": "School Lunch",
+    "origin": [
+      "Japanese"
+    ],
+    "total_minutes": 15,
+    "serves": 2,
+    "tags": [
+      "Kid-friendly",
+      "Nut-free",
+      "Thermos-friendly"
+    ],
+    "ingredients": [
+      "2 packs fresh udon",
+      "150 g chicken strips",
+      "2 cups shredded cabbage",
+      "1 carrot, sliced",
+      "Sauce: 2 tbsp soy, 1 tbsp oyster sauce, 1 tsp sugar"
+    ],
+    "method": "1. Loosen udon in hot water 1 min, then drain.\n2. Stir-fry chicken 4 min.\n3. Add cabbage and carrot, 2 min.\n4. Add udon and sauce, toss 2 min. Pack in a warm thermos.",
+    "calories_per_serve": 520,
+    "protein_g_per_serve": 26,
+    "nutrition_rating": "4 ★★★★☆",
+    "nutrition_notes": "Good veg load; cabbage holds up well in a lunchbox."
+  }
+]
