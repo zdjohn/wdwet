@@ -228,7 +228,7 @@ export async function clearNight(weekStart: IsoDate, date: IsoDate): Promise<Wri
         kind: "unfilled",
         recipe_id: null,
         leftover_of: null,
-        locked: true,
+        locked: false,
         score_reasons: [],
         message: "No leftovers, because the dinner they came from was left open.",
       })
