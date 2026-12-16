@@ -72,7 +72,7 @@ export type PlannerInput = {
   readonly household: {
     readonly cuisines: readonly string[];
     readonly equipment: readonly string[];
-    readonly weeklyBudget: number;
+    readonly weeklyBudget: number | null;
     readonly dinners: Readonly<Record<Weekday, DinnerSetting>>;
   };
   readonly members: readonly PlannerMember[];

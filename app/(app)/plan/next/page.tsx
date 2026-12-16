@@ -92,7 +92,9 @@ export default async function NextPlanPage() {
         <div className="rounded-2xl border bg-card p-4">
           <div className="text-sm text-muted-foreground">Estimated cost</div>
           <div className="text-lg font-semibold">
-            ${Math.round(plan.estCost)} of ${Math.round(plan.budget)}
+            {plan.budget === null
+              ? `$${Math.round(plan.estCost)}`
+              : `$${Math.round(plan.estCost)} of $${Math.round(plan.budget)}`}
           </div>
         </div>
       </div>

@@ -43,11 +43,11 @@ To drive something else, write another `*.verify.ts` file in `tests/verify/` and
 
 - `signIn(page, email)` signs in for real: it submits `/login`, reads the email from the mail catcher and follows the link.
 - `seedTestFamily()` creates a ready household through the service role when setup is not the thing under test.
-- `completeSetupInBrowser(page)` does setup through the screen.
+- `completeSetupInBrowser(page)` does setup through the five-step wizard on `/setup` (names, food rules, weeknights, budget and shops, then "Build my first plan"), then sets member details on `/family`. `goToStep(page, "rules")` moves between wizard steps.
 - `pinToday(page, "2026-12-15", baseURL)` sets the app's date. Next week is then 21 to 27 December 2026.
 - `admin` is a service-role client for checking rows.
 
-Stable handles: form names (`Add a person`, `Add a food rule`, `Add to pantry`), labels (`Sam home on Tuesday`, `Weekly food budget (AUD)`), buttons (`Build next week's plan`, `Swap Wednesday`, `Lock Monday`, `Lock plan and make shopping list`, `Save rating`), and `data-testid` values `plan-night`, `shopping-item`, `skipped-item`, `prep-task`, `week-night`, `member-card`, `rule-chip`. Each `plan-night` carries `data-date`, `data-kind` and `data-recipe`.
+Stable handles: form names (`Add a person`, with its `Add` button, `Add a food rule`, `Add to pantry`), labels (`Sam home on Tuesday`, `Weekly food budget (AUD)`), buttons (`Build my first plan`, `Next`, `Back`, `Skip`, `Skip the rest and build my plan`, `Build next week's plan`, `Swap Wednesday`, `Lock Monday`, `Lock plan and make shopping list`, `Save rating`), and `data-testid` values `plan-night`, `shopping-item`, `skipped-item`, `prep-task`, `week-night`, `member-card`, `rule-chip`. Each `plan-night` carries `data-date`, `data-kind` and `data-recipe`.
 
 ## Evidence
 

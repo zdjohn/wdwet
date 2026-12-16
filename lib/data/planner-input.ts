@@ -13,7 +13,7 @@ import type {
 
 export type PlannerRows = {
   readonly weekStart: IsoDate;
-  readonly household: { cuisines: string[]; equipment: string[]; weekly_budget: number };
+  readonly household: { cuisines: string[]; equipment: string[]; weekly_budget: number | null };
   readonly dinnerSettings: readonly {
     weekday: number;
     mode: "cook" | "leftovers";

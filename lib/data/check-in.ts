@@ -27,7 +27,7 @@ export type CheckInView = {
   readonly pantry: readonly { id: string; name: string; qty: number; unit: string; useFirst: boolean }[];
   readonly ingredients: readonly { id: string; name: string; unit: string }[];
   readonly budget: number | null;
-  readonly householdBudget: number;
+  readonly householdBudget: number | null;
   readonly requests: string;
   readonly hasPlan: boolean;
 };

@@ -299,7 +299,7 @@ export type PlanView = {
   readonly weekStart: IsoDate;
   readonly status: "draft" | "locked";
   readonly estCost: number;
-  readonly budget: number;
+  readonly budget: number | null;
   readonly hardRules: readonly string[];
   readonly nights: readonly PlanNightView[];
 };

@@ -195,7 +195,8 @@ function termValues(
   const average = recentAverageRating(recipe, weekStart);
   const pantry = pantryMatches(input, recipe);
   const budget = input.checkIn.budget ?? input.household.weeklyBudget;
-  const share = totalServingsToCook > 0 ? budget * (slot.servingsToCook / totalServingsToCook) : 0;
+  const share =
+    budget !== null && totalServingsToCook > 0 ? budget * (slot.servingsToCook / totalServingsToCook) : 0;
 
   return {
     cuisine:

@@ -14,7 +14,7 @@ test(
     );
     const form = page.getByRole("form", { name: "Add a person" });
     await form.getByLabel("Name").fill("Captured");
-    await form.getByRole("button", { name: "+ Add a person" }).click();
+    await form.getByRole("button", { name: "Add", exact: true }).click();
     const original = await captured;
     await expect(page.getByTestId("member-card").filter({ hasText: "Captured" })).toBeVisible();
 

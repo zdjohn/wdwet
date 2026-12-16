@@ -14,9 +14,9 @@ export function AddRuleForm({ members }: { members: readonly MemberView[] }) {
   const { state, pending, resetKey, formProps } = useFormAction(addRuleAction);
   const foodError = fieldError(state, "food") ?? fieldError(state, "who");
   return (
-    <form {...formProps} key={resetKey} aria-label="Add a food rule" className="flex flex-col gap-3">
-      <div className="flex flex-wrap items-end gap-3">
-        <label className="flex min-w-40 flex-1 flex-col gap-1.5 text-sm text-muted-foreground">
+    <form key={resetKey} {...formProps} aria-label="Add a food rule" className="flex flex-col gap-3">
+      <div className="grid grid-cols-2 gap-3">
+        <label className="flex min-w-0 flex-col gap-1.5 text-sm text-muted-foreground">
           Who
           <NativeSelect name="who" defaultValue="everyone">
             <NativeSelectOption value="everyone">Everyone</NativeSelectOption>
@@ -27,7 +27,7 @@ export function AddRuleForm({ members }: { members: readonly MemberView[] }) {
             ))}
           </NativeSelect>
         </label>
-        <label className="flex min-w-40 flex-1 flex-col gap-1.5 text-sm text-muted-foreground">
+        <label className="flex min-w-0 flex-col gap-1.5 text-sm text-muted-foreground">
           Rule type
           <NativeSelect name="kind" defaultValue="allergy">
             {RULE_KINDS.map((kind) => (
@@ -37,7 +37,7 @@ export function AddRuleForm({ members }: { members: readonly MemberView[] }) {
             ))}
           </NativeSelect>
         </label>
-        <label className="flex min-w-48 flex-2 flex-col gap-1.5 text-sm text-muted-foreground">
+        <label className="col-span-2 flex flex-col gap-1.5 text-sm text-muted-foreground">
           Food or ingredient
           <Input
             name="food"
@@ -47,7 +47,12 @@ export function AddRuleForm({ members }: { members: readonly MemberView[] }) {
             aria-describedby={foodError === undefined ? undefined : "rule-food-error"}
           />
         </label>
-        <Button type="submit" variant="secondary" disabled={pending}>
+        <Button
+          type="submit"
+          variant="secondary"
+          disabled={pending}
+          className="col-span-2 w-full sm:w-auto sm:justify-self-start"
+        >
           Add rule
         </Button>
       </div>

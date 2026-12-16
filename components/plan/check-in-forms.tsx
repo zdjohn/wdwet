@@ -31,7 +31,9 @@ export function CheckInForm({ view }: { view: CheckInView }) {
             name="budget"
             inputMode="decimal"
             defaultValue={view.budget ?? ""}
-            placeholder={`Same as usual ($${view.householdBudget})`}
+            placeholder={
+              view.householdBudget === null ? "No budget set" : `Same as usual ($${view.householdBudget})`
+            }
             autoComplete="off"
             aria-invalid={budgetError !== undefined}
             aria-describedby={budgetError === undefined ? undefined : "budget-error"}

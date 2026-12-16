@@ -19,7 +19,7 @@ test("IR1-B1 a member added while the check-in is open stays home", async ({ pag
 
   const other = await page.context().newPage();
   await other.goto("/family");
-  await addPerson(other, { name: "Nan", age: null, cooks: false, kids: false });
+  await addPerson(other, { name: "Nan" });
   await addRule(other, { who: "Nan", kind: "Allergy", food: "soy" });
   await other.close();
 

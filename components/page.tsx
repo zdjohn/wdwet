@@ -72,7 +72,7 @@ export function Chip({
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm",
+        "inline-flex max-w-full items-center gap-2 rounded-full px-3 py-1.5 text-sm",
         tone === "neutral" && "bg-muted text-foreground",
         tone === "warning" && "bg-destructive-soft font-semibold text-destructive",
         tone === "accent" && "bg-accent font-semibold text-accent-foreground",
